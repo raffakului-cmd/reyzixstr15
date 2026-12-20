@@ -1,0 +1,2824 @@
+<!DOCTYPE html>
+<html lang="id" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Reyzix Store - Jual Beli Akun Game</title>
+    <meta name="description" content="Reyzix Store - Jual beli akun game terpercaya, cek stok terbaru dan pengumuman resmi.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Reyzix Store">
+    <meta property="og:title" content="Reyzix Store | Jual Beli Akun Game">
+    <meta property="og:description" content="Cek stok akun game terbaru hanya di Reyzix Store.">
+    <meta property="og:image" content="https://cdn.phototourl.com/member/2026-12-15-7bc63039-e2b5-493c-8182-64865a8eae34.jpg">
+    <meta property="og:image:secure_url" content="https://cdn.phototourl.com/member/2026-12-15-7bc63039-e2b5-493c-8182-64865a8eae34.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://cdn.phototourl.com/member/2026-12-15-7bc63039-e2b5-493c-8182-64865a8eae34.jpg">
+  <!-- Favicon untuk Google Search -->
+  <link rel="icon" type="image/jpeg" sizes="96x96" href="https://cdn.phototourl.com/anon/2026-12-17-22092cc8-88ef-4bc8-ba06-66fd645c33ec.jpg">
+  <link rel="shortcut icon" href="https://cdn.phototourl.com/anon/2026-12-17-22092cc8-88ef-4bc8-ba06-66fd645c33ec.jpg">
+  <link rel="apple-touch-icon" href="https://cdn.phototourl.com/anon/2026-12-17-22092cc8-88ef-4bc8-ba06-66fd645c33ec.jpg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            300: '#93c5fd',
+                            400: '#60a5fa',
+                            500: '#2563eb',
+                            600: '#0000ff',
+                            // Biru Murni (#ffffff)
+                            700: '#1d4ed8',
+                            800: '#1e40af',
+                            900: '#1e3a8a',
+                            dark: '#080c14',
+                            card: '#0f172a',
+                            border: '#1e293b'
+                        },
+                        neon: {
+                            blue: '#0a1322',
+                            purple: '#0a1322',
+                            emerald: '#10b981',
+                            amber: '#f59e0b'
+                        }
+                    },
+                    animation: {
+                        'modal-pop': 'modalPop 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+                        'glow-pulse': 'glowPulse 3s ease-in-out infinite alternate',
+                        'float': 'float 4s ease-in-out infinite'
+                    },
+                    keyframes: {
+                        modalPop: {
+                            '0%': {
+                                opacity: '0',
+                                transform: 'scale(0.95) translateY(10px)'
+                            },
+                            '100%': {
+                                opacity: '1',
+                                transform: 'scale(1) translateY(0)'
+                            }
+                        },
+                        glowPulse: {
+                            '0%': {
+                                opacity: '0.4'
+                            },
+                            '100%': {
+                                opacity: '0.8'
+                            }
+                        },
+                        float: {
+                            '0%, 100%': {
+                                transform: 'translateY(0px)'
+                            },
+                            '50%': {
+                                transform: 'translateY(-6px)'
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Rajdhani:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #0D1728;
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+        .font-rajdhani {
+            font-family: 'Rajdhani', sans-serif;
+        }
+    }
+    ::-webkit-scrollbar-thumb {
+        background: #0000ff;
+        border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+        background: #2563eb;
+    }
+    /* Hide scrollbar for clean filter scrolling */
+    .scrollbar-none::-webkit-scrollbar {
+        display: none !important;
+        width: 0 !important;
+        height: 0 !important;
+    }
+    .scrollbar-none {
+        -ms-overflow-style: none !important;
+        scrollbar-width: none !important;
+    }
+    .glass-card {
+        background: linear-gradient(145deg, rgba(15, 23, 42, 0.85) 0%, rgba(10, 15, 28, 0.95) 100%);
+        backdrop-filter: blur(16px);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .glass-card-hover {
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .glass-card-hover:hover {
+        border-color: rgba(0, 0, 255, 0.5);
+        box-shadow: 0 10px 30px -10px rgba(0, 0, 255, 0.4);
+        transform: translateY(-3px);
+    }
+    .glow-brand {
+        box-shadow: 0 0 25px rgba(0, 0, 255, 0.4);
+    }
+    .glow-brand-sm {
+        box-shadow: 0 0 12px rgba(0, 0, 255, 0.3);
+    }
+    /* Click Ripple Animation Effect */
+    .click-ripple {
+        position: absolute;
+        border-radius: 50%;
+        transform: scale(0);
+        animation: ripple-animation 0.5s ease-out;
+        background: rgba(0, 0, 255, 0.4);
+        pointer-events: none;
+    }
+    @keyframes ripple-animation {
+        to {
+            transform: scale(4);
+            opacity: 0;
+        }
+    }
+    .card-click-effect {
+        transition: transform 0.15s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.15s ease;
+    }
+    .card-click-effect:active {
+        transform: scale(0.96) !important;
+        box-shadow: 0 0 25px rgba(0, 0, 255, 0.6) !important;
+    }
+
+    /* Reyzix glass header + mobile app navigation */
+    .site-header-glass{background:rgba(18,28,49,.48)!important;backdrop-filter:blur(26px) saturate(180%);-webkit-backdrop-filter:blur(26px) saturate(180%);border-bottom:1px solid rgba(255,255,255,.16);box-shadow:0 8px 32px rgba(0,0,0,.16)}
+    .bottom-nav{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:45;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;padding:7px;border:1px solid rgba(255,255,255,.2);border-radius:23px;background:linear-gradient(135deg,rgba(255,255,255,.13),rgba(255,255,255,.035) 48%,rgba(40,70,130,.12));backdrop-filter:blur(30px) saturate(190%);-webkit-backdrop-filter:blur(30px) saturate(190%);box-shadow:0 14px 42px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,255,255,.16)}
+    .bottom-nav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:8px 3px;border-radius:17px;color:#b3bfd2;font-size:10px;font-weight:800;transition:color .32s cubic-bezier(.22,1,.36,1),background .32s cubic-bezier(.22,1,.36,1),box-shadow .32s cubic-bezier(.22,1,.36,1),transform .32s cubic-bezier(.22,1,.36,1);will-change:transform,background}
+    .bottom-nav button i{font-size:16px;transition:color .2s ease}.bottom-nav button:active{transform:scale(.97)}.bottom-nav button.active{color:#fff;background:transparent!important;border-color:transparent!important;box-shadow:none!important}.bottom-nav button.active i{transform:none}
+    .page-section{display:none;min-height:55vh}.page-section.active{display:block;animation:pageIn .22s ease both}@keyframes pageIn{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+    .promo-slide{display:block;position:relative;width:100%;aspect-ratio:16/6;min-height:125px;max-height:280px;overflow:hidden;border-radius:18px;background:#101a30;border:1px solid rgba(255,255,255,.1)}
+    .promo-slide img{width:100%;height:100%;object-fit:cover}.promo-slide:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.18));pointer-events:none}
+    /* Category rail: full labels, reliable horizontal touch scrolling */
+    .category-rail-wrap{display:block;width:100%;max-width:100%;overflow-x:auto!important;overflow-y:hidden!important;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;touch-action:pan-x;scrollbar-width:none;padding:4px 1px 7px;scroll-behavior:smooth;}
+    .category-rail-wrap::-webkit-scrollbar{display:none;width:0;height:0}
+    .category-rail{display:flex!important;flex-flow:row nowrap!important;align-items:center;justify-content:flex-start;gap:7px;width:max-content;min-width:max-content;max-width:none;}
+    .category-rail .cat-btn{display:inline-flex!important;align-items:center;justify-content:center;flex:0 0 auto!important;flex-shrink:0!important;width:auto!important;min-width:max-content;max-width:none;white-space:nowrap!important;word-break:keep-all;overflow:visible;text-overflow:clip;line-height:1.25;font-size:10px!important;padding:6px 9px!important;min-height:30px;scroll-snap-align:start;}
+    .category-rail .cat-btn i{flex:0 0 auto;margin-right:4px;font-size:10px}
+    /* Kategori kompak mengikuti referensi; rail tetap bisa digeser horizontal */
+    .category-rail-wrap{display:block;width:100%;max-width:100%;padding:2px 1px 5px!important;overflow-x:auto!important;overflow-y:hidden!important;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;touch-action:pan-x;scrollbar-width:none!important;}
+    .category-rail{display:flex!important;flex-flow:row nowrap!important;align-items:center;justify-content:flex-start;gap:7px!important;width:max-content;min-width:max-content;max-width:none;}
+    .category-rail .cat-btn{position:relative;isolation:isolate;display:inline-flex!important;align-items:center;justify-content:center;flex:0 0 auto!important;flex-shrink:0!important;width:auto!important;min-width:max-content!important;max-width:none!important;min-height:32px!important;height:32px!important;padding:0 10px!important;white-space:nowrap!important;word-break:keep-all;overflow:visible!important;text-overflow:clip;line-height:1.1!important;font-size:11px!important;font-weight:700!important;border:1px solid #263247!important;border-radius:10px!important;background:transparent!important;color:#e2e8f0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;scroll-snap-align:start;transition:background .18s ease,border-color .18s ease,transform .18s ease;}
+    .category-rail .cat-btn:before{content:none!important;display:none!important}
+    .category-rail .cat-btn i{flex:0 0 auto;font-size:12px!important;margin-right:5px!important}
+    .category-rail .cat-btn.active{background:#1715ed!important;border-color:#2927ff!important;color:#fff!important;box-shadow:0 0 0 1px rgba(23,21,237,.12)!important}
+    .category-rail .cat-btn:active{transform:scale(.98)}
+    /* Search field selebar area konten dan proporsional seperti referensi mobile */
+    #homeSearchInput,#searchInput{display:block;width:100%!important;max-width:100%;height:42px!important;min-height:42px;padding-top:0!important;padding-bottom:0!important;padding-right:12px!important;font-size:13px!important;border-radius:14px!important;box-sizing:border-box;}
+    #homeSearchInput{padding-left:38px!important;background:rgba(15,23,42,.72)!important;border-color:rgba(148,163,184,.22)!important;}
+    #searchInput{padding-left:38px!important;background:rgba(15,23,42,.82)!important;border-color:rgba(148,163,184,.2)!important;}
+    .relative:has(>#homeSearchInput),.relative:has(>#searchInput){width:100%!important;max-width:100%!important;}
+    /* Saat halaman profil dibuka, header profil menempel di bagian paling atas viewport. */
+    body.profile-open>.site-header-glass{display:none!important}
+    body.profile-open main{padding-top:0!important}
+    body.profile-open #pageProfile{margin-top:0!important}
+    #pageProfile>.sticky{top:0!important}
+    .stock-more-link{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:100%;margin:18px auto 4px;color:#dbeafe;font-size:14px;font-weight:800;letter-spacing:.01em;text-decoration:none;cursor:pointer;background:none;border:0;padding:8px 0;text-align:center}
+    .stock-more-link i{font-size:17px;color:#60a5fa;transition:transform .18s ease}
+    .stock-more-link:active{color:#60a5fa}.stock-more-link:active i{transform:translateX(4px)}
+    .announcement-content{overflow-wrap:anywhere;line-height:1.75;color:#dbe4f2;font-size:13px}.announcement-content a{color:#60a5fa;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+    .announcement-card{background:linear-gradient(145deg,rgba(18,29,50,.95),rgba(10,17,31,.94));border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:15px}
+    body{padding-bottom:100px!important}
+    @media(min-width:768px){.bottom-nav{left:50%;right:auto;transform:translateX(-50%);width:min(460px,calc(100% - 32px));bottom:18px}.promo-slide{aspect-ratio:16/5;max-height:310px}}
+
+
+    /* Profil lebih ringkas dan proporsional mengikuti referensi mobile */
+    #pageProfile .profile-content{width:100%;max-width:560px;margin:0 auto;box-sizing:border-box;padding-left:20px!important;padding-right:20px!important;padding-top:16px!important;padding-bottom:28px!important;gap:12px!important}
+    #pageProfile .profile-content>div:first-child{min-height:88px!important;padding:10px!important;gap:12px!important;border-radius:20px!important}
+    #pageProfile #profilePagePhoto{width:56px!important;height:56px!important;border-width:2px!important}
+    #pageProfile #profilePageName{font-size:15px!important;line-height:1.25!important}
+    #pageProfile #profilePageEmail{font-size:12px!important;line-height:1.35!important}
+    #pageProfile #profileLoginBtn{margin-top:6px!important;padding:6px 10px!important;font-size:10px!important;border-radius:9px!important}
+    /* Kartu poin: susunan satu baris di atas, deskripsi di bawah seperti gambar referensi */
+    #pageProfile #profilePagePointsCard{width:100%!important;box-sizing:border-box!important;padding:20px 18px 22px!important;border-radius:24px!important;gap:14px!important;min-height:0!important;overflow:visible!important}
+    #pageProfile #profilePagePointsCard>div:first-child{display:flex!important;flex-direction:row!important;justify-content:space-between!important;align-items:center!important;gap:14px!important;min-height:68px!important}
+    #pageProfile #profilePagePointsCard>div:first-child>div:first-child{display:flex!important;align-items:center!important;gap:12px!important;flex:1 1 auto!important;min-width:0!important}
+    #pageProfile #profilePagePointsCard>div:first-child>div:first-child>div:first-child{width:68px!important;height:68px!important;flex:0 0 68px!important;border-radius:20px!important}
+    #pageProfile #profilePagePointsCard>div:first-child>div:first-child>div:first-child i{font-size:26px!important}
+    #pageProfile #profilePagePointsCard>div:first-child>div:first-child>div:last-child{display:flex!important;flex-direction:column!important;align-items:flex-start!important;min-width:0!important}
+    #pageProfile #profilePagePointsCard>div:first-child>div:first-child>div:last-child p:first-child{font-size:18px!important;line-height:1.25!important;white-space:nowrap!important;word-break:keep-all!important}
+    #pageProfile #profilePagePoints{display:block!important;font-size:26px!important;line-height:1.2!important;margin-top:4px!important;white-space:nowrap!important}
+    #pageProfile #profilePagePointsCard button{padding:16px 22px!important;font-size:18px!important;line-height:1.25!important;border-radius:24px!important;gap:10px!important;white-space:nowrap!important;max-width:none!important;flex:0 0 auto!important}
+    #pageProfile #profilePagePointsCard>p{padding-top:18px!important;padding-bottom:0!important;font-size:18px!important;line-height:1.65!important;overflow-wrap:normal!important}
+    @media(max-width:600px){
+      #pageProfile #profilePagePointsCard{padding:16px 13px 17px!important;border-radius:20px!important}
+      #pageProfile #profilePagePointsCard>div:first-child{gap:8px!important}
+      #pageProfile #profilePagePointsCard>div:first-child>div:first-child{gap:8px!important}
+      #pageProfile #profilePagePointsCard>div:first-child>div:first-child>div:first-child{width:48px!important;height:48px!important;flex-basis:48px!important;border-radius:14px!important}
+      #pageProfile #profilePagePointsCard>div:first-child>div:first-child>div:first-child i{font-size:20px!important}
+      #pageProfile #profilePagePointsCard>div:first-child>div:first-child>div:last-child p:first-child{font-size:12px!important}
+      #pageProfile #profilePagePoints{font-size:19px!important}
+      #pageProfile #profilePagePointsCard button{padding:11px 10px!important;font-size:12px!important;border-radius:15px!important;gap:6px!important}
+      #pageProfile #profilePagePointsCard>p{padding-top:13px!important;font-size:13px!important;line-height:1.65!important}
+    }
+    @media(max-width:360px){
+      #pageProfile #profilePagePointsCard button{font-size:10px!important;padding:10px 8px!important}
+      #pageProfile #profilePagePointsCard>div:first-child>div:first-child>div:first-child{width:42px!important;height:42px!important;flex-basis:42px!important}
+      #pageProfile #profilePagePointsCard>div:first-child>div:first-child>div:last-child p:first-child{font-size:11px!important}
+    }
+    #pageProfile #profilePagePointsCard+div{border-radius:19px!important}
+    #pageProfile #profilePagePointsCard+div>a{min-height:64px!important;padding:10px 14px!important}
+    #pageProfile #profilePagePointsCard+div>a>div{gap:10px!important}
+    #pageProfile #profilePagePointsCard+div>a>div>div:first-child{width:36px!important;height:36px!important;border-radius:11px!important}
+    #pageProfile #profilePagePointsCard+div>a>div>div:first-child i{font-size:16px!important}
+    #pageProfile #profilePagePointsCard+div>a p.text-base{font-size:13px!important;line-height:1.25!important}
+    #pageProfile #profilePagePointsCard+div>a p.text-sm{font-size:11px!important;line-height:1.35!important;margin-top:2px!important}
+    #pageProfile #profilePagePointsCard+div>a>i{font-size:12px!important}
+    #pageProfile #profileAdminAction button,#pageProfile #profileUserAction button{padding:10px 12px!important;font-size:12px!important;border-radius:14px!important}
+    @media(min-width:768px){#pageProfile .profile-content{max-width:520px!important}}
+
+
+</style>
+</head>
+<body class="min-h-screen flex flex-col justify-between selection:bg-brand-600 selection:text-white pb-12">
+
+<!-- HEADER / NAVIGATION BAR -->
+<header class="sticky top-0 z-40 site-header-glass">
+<div class="max-w-7xl mx-auto px-3 sm:px-6 py-2.5 sm:py-3 flex items-center justify-between gap-2">
+<!-- Logo & Brand Name -->
+<div class="flex items-center gap-2.5 sm:gap-3 shrink-0">
+<div class="relative group shrink-0">
+<img src="https://cdn.phototourl.com/member/2026-11-07-290aaf16-ae5b-42b3-9101-71d0cad2dc1a.jpg"
+alt="Reyzix.Str Logo"
+class="w-9 h-9 sm:w-11 sm:h-11 rounded-full object-cover border-2 border-brand-500 shadow-md glow-brand-sm transition duration-300 group-hover:scale-105"
+onerror="this.src='https://placehold.co/100x100/0000ff/ffffff?text=REY'">
+</span>
+</div>
+
+<!-- Nama toko biasa; akses admin muncul otomatis setelah login Gmail admin -->
+<div class="select-none group flex items-center h-full" title="Reyzix Store">
+<h1 class="text-lg sm:text-2xl font-black tracking-wider font-rajdhani text-white group-hover:text-brand-400 transition-colors flex items-center gap-2 my-auto leading-none">
+Reyzix Store
+<span class="text-[9px] bg-brand-600/30 text-brand-300 border border-brand-500/40 px-2 py-0.5 rounded-md uppercase tracking-widest hidden sm:inline-block font-sans font-bold">
+Official
+</span>
+</h1>
+</div>
+</div>
+
+<!-- Header Right Menu -->
+<div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+<!-- Bagikan website -->
+<button id="shareWebsiteBtn" type="button" onclick="shareWebsite()" title="Bagikan Website" aria-label="Bagikan Website" class="flex items-center gap-1.5 rounded-xl border border-white/20 bg-white/10 hover:bg-white/20 text-white text-xs font-bold px-2.5 py-2 transition-all active:scale-95 backdrop-blur-xl shadow-lg">
+  <i class="fa-solid fa-share-nodes"></i><span class="hidden sm:inline">Bagikan</span>
+</button>
+<!-- Admin Mode Badge -->
+<button id="adminBadge" onclick="openAdminModal()" class="hidden items-center gap-1.5 bg-amber-500/10 hover:bg-amber-500/20 border border-amber-500/40 text-amber-400 text-xs px-2.5 sm:px-3 py-1.5 rounded-full font-bold shadow-sm transition active:scale-95">
+<i class="fa-solid fa-user-shield text-xs"></i>
+<span class="hidden sm:inline">Panel Admin</span>
+</button>
+
+<!-- Tombol Kirim Saldo X-nas Poin (Khusus Admin) -->
+<button id="adminKirimPoinBtn" onclick="bukaModalKirimPoin()" title="Kirim Saldo X-nas Poin"
+    class="hidden items-center gap-1.5 bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/30 text-amber-400 text-xs font-bold px-2.5 py-1.5 rounded-xl transition-all active:scale-95">
+    <i class="fa-solid fa-coins text-xs"></i>
+    <span class="hidden sm:inline">Kirim Poin</span>
+</button>
+
+<!-- Login Google Button -->
+<button id="loginGoogleBtn" onclick="loginWithGoogle()"
+    class="bg-white/10 hover:bg-white/20 border border-white/15 text-white text-xs font-bold px-3 py-1.5 rounded-xl transition-all flex items-center gap-2 shadow-sm active:scale-95">
+    <!-- Logo Google 4 Warna Asli (SVG) -->
+    <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24">
+        <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
+        <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z"/>
+        <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z"/>
+        <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z"/>
+    </svg>
+    <span>Login</span>
+</button>
+
+<!-- Info User Setelah Login (Serasi dengan Tema Gelap) -->
+<!-- Foto Profil User (Klik untuk buka Modal Profil) -->
+<button id="userProfile" onclick="openUserProfileModal()" title="Profil Saya"
+    class="hidden items-center justify-center rounded-full p-0.5 bg-gradient-to-tr from-brand-500 to-amber-400 hover:scale-105 active:scale-95 transition-all shadow-md">
+    <img id="userPhoto" src="" referrerpolicy="no-referrer" alt="Foto Profil" class="w-8 h-8 rounded-full border-2 border-slate-900 object-cover">
+</button>
+</div>
+</div>
+</header>
+
+<main class="max-w-7xl mx-auto px-3 sm:px-6 pt-4 sm:pt-6 w-full flex-grow space-y-4 sm:space-y-6">
+  <!-- BERANDA -->
+  <section id="pageHome" class="page-section active space-y-4 sm:space-y-6">
+    <div class="relative rounded-2xl overflow-hidden border border-white/10 bg-slate-900 shadow-2xl glow-brand aspect-[2.1/1] sm:aspect-[3/1] min-h-[145px] sm:min-h-[200px] flex items-center">
+      <div class="absolute -right-12 -bottom-12 w-48 h-48 bg-brand-600/20 rounded-full blur-3xl pointer-events-none"></div>
+      <div id="bannerCarousel" class="w-full h-full flex relative z-10"></div>
+      <div id="bannerDots" class="absolute bottom-2 sm:bottom-3 left-1/2 -translate-x-1/2 z-20 flex gap-1.5"></div>
+    </div>
+    <!-- MENU CEPAT: TETAP DITAMPILKAN DI BAWAH BANNER UTAMA -->
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-4">
+      <a href="https://whatsapp.com/channel/0029VbD1QwQEQIarbGt38H07" target="_blank" rel="noopener" class="glass-card p-3 sm:p-4 rounded-2xl flex items-center justify-between gap-2 glass-card-hover group"><div class="min-w-0"><h4 class="text-xs sm:text-sm font-extrabold text-white">Saluran WA</h4><p class="text-[10px] sm:text-xs text-slate-400 mt-1">Update stok terbaru</p></div><span class="w-9 h-9 rounded-xl bg-amber-500/10 border border-amber-500/30 text-amber-400 flex items-center justify-center shrink-0"><i class="fa-solid fa-bullhorn"></i></span></a>
+      <a href="https://reyzixx-storetopup.my.id" target="_blank" rel="noopener" class="glass-card p-3 sm:p-4 rounded-2xl flex items-center justify-between gap-2 glass-card-hover group"><div class="min-w-0"><h4 class="text-xs sm:text-sm font-extrabold text-white">Top up game</h4><p class="text-[10px] sm:text-xs text-slate-400 mt-1">Hot & cepat</p></div><span class="w-9 h-9 rounded-xl bg-red-500/10 border border-red-500/30 text-red-400 flex items-center justify-center shrink-0"><i class="fa-solid fa-fire"></i></span></a>
+      <a href="https://wa.me/6285355108535?text=Halo%20Admin%20Reyzix.Str%2C%20saya%20ingin%20menjual%20akun%20game%20saya" target="_blank" rel="noopener" class="glass-card p-3 sm:p-4 rounded-2xl flex items-center justify-between gap-2 glass-card-hover group"><div class="min-w-0"><h4 class="text-xs sm:text-sm font-extrabold text-white">Jual Akun</h4><p class="text-[10px] sm:text-xs text-slate-400 mt-1">Tawarkan akunmu</p></div><span class="w-9 h-9 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 flex items-center justify-center shrink-0"><i class="fa-solid fa-hand-holding-dollar"></i></span></a>
+      <a href="https://wa.me/6285355108535?text=Jaspost%20Reyzix%20str%0A%0ANo%3A%0ANama%3A%20%0AAkun%3A%0ALogin%3A%0AHarga%3A%20%0AEmail%20pemulihan%2Fbind%3A" target="_blank" rel="noopener" class="glass-card p-3 sm:p-4 rounded-2xl flex items-center justify-between gap-2 glass-card-hover group"><div class="min-w-0"><h4 class="text-xs sm:text-sm font-extrabold text-white">Jaspost</h4><p class="text-[10px] sm:text-xs text-slate-400 mt-1">Post & jual akunmu</p></div><span class="w-9 h-9 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 flex items-center justify-center shrink-0"><i class="fa-solid fa-upload"></i></span></a>
+    </div>
+<div class="relative w-full">
+      <input type="text" id="homeSearchInput" oninput="syncHomeSearch(this.value)" placeholder="Cari kode akun atau spesifikasi..." class="w-full bg-slate-900/65 border border-white/15 text-xs rounded-xl pl-9 pr-3 py-2.5 text-white placeholder-slate-400 focus:outline-none focus:border-brand-400/70 focus:bg-slate-900/75 transition shadow backdrop-blur-xl">
+      <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-xs text-slate-400"></i>
+    </div>
+    <div class="category-rail-wrap" aria-label="Kategori akun"><div class="category-rail" id="homeCategoryTabs">
+      <button data-category="Semua" class="cat-btn active bg-brand-600 text-white font-bold px-3.5 py-2.5 rounded-xl whitespace-nowrap border border-brand-500/50"><i class="fa-solid fa-border-all"></i> Semua</button>
+      <button data-category="FF 100-2JT" class="cat-btn bg-slate-900/80 text-slate-300 font-semibold px-3.5 py-2.5 rounded-xl whitespace-nowrap border border-white/10"><i class="fa-solid fa-fire text-emerald-400"></i> FF 100-2JT</button>
+      <button data-category="FF 2JT-10JT" class="cat-btn bg-slate-900/80 text-slate-300 font-semibold px-3.5 py-2.5 rounded-xl whitespace-nowrap border border-white/10"><i class="fa-solid fa-fire text-amber-400"></i> FF 2JT-10JT</button>
+      <button data-category="FREE FIRE SULTAN" class="cat-btn bg-slate-900/80 text-slate-300 font-semibold px-3.5 py-2.5 rounded-xl whitespace-nowrap border border-white/10"><i class="fa-solid fa-fire text-red-500"></i> FREE FIRE SULTAN</button>
+      <button data-category="GAME LAIN" class="cat-btn bg-slate-900/80 text-slate-300 font-semibold px-3.5 py-2.5 rounded-xl whitespace-nowrap border border-white/10">GAME LAIN</button>
+      <button data-category="RENTAL" class="cat-btn bg-slate-900/80 text-slate-300 font-semibold px-3.5 py-2.5 rounded-xl whitespace-nowrap border border-white/10"><i class="fa-solid fa-clock"></i> RENTAL</button>
+    </div></div>
+    <div id="homeStockGrid" class="grid grid-cols-2 gap-2.5 sm:gap-4"></div>
+    <a href="#stok" class="stock-more-link" onclick="event.preventDefault();showPage('stock');return false;">Selengkapnya <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i></a>
+  </section>
+
+  <!-- STOK -->
+  <section id="pageStock" class="page-section space-y-4">
+<div class="relative w-full"><input type="text" id="searchInput" oninput="filterProducts()" placeholder="Cari kode akun atau spesifikasi..." class="w-full bg-slate-900/80 border border-white/10 text-xs rounded-lg pl-9 pr-3 py-2.5 text-white placeholder-slate-500 focus:outline-none focus:border-brand-500 transition shadow-inner"><i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-xs text-slate-400"></i></div>
+    <div class="category-rail-wrap" aria-label="Kategori stok"><div class="category-rail" id="categoryTabs">
+      <button data-category="Semua" class="cat-btn active bg-brand-600 text-white font-bold px-3.5 py-2.5 rounded-xl whitespace-nowrap transition border border-brand-500/50 flex items-center gap-1.5 shadow-md"><i class="fa-solid fa-border-all"></i> Semua</button>
+      <button data-category="FF 100-2JT" class="cat-btn bg-slate-900/80 text-slate-300 font-semibold px-3.5 py-2.5 rounded-xl whitespace-nowrap border border-white/10"><i class="fa-solid fa-fire text-emerald-400"></i> FF 100-2JT</button>
+      <button data-category="FF 2JT-10JT" class="cat-btn bg-slate-900/80 text-slate-300 font-semibold px-3.5 py-2.5 rounded-xl whitespace-nowrap border border-white/10"><i class="fa-solid fa-fire text-amber-400"></i> FF 2JT-10JT</button>
+      <button data-category="FREE FIRE SULTAN" class="cat-btn bg-slate-900/80 text-slate-300 font-semibold px-3.5 py-2.5 rounded-xl whitespace-nowrap border border-white/10"><i class="fa-solid fa-fire text-red-500"></i> FREE FIRE SULTAN</button>
+      <button data-category="GAME LAIN" class="cat-btn bg-slate-900/80 text-slate-300 font-semibold px-3.5 py-2.5 rounded-xl whitespace-nowrap border border-white/10">GAME LAIN</button>
+      <button data-category="RENTAL" class="cat-btn bg-slate-900/80 text-slate-300 font-semibold px-3.5 py-2.5 rounded-xl whitespace-nowrap border border-white/10"><i class="fa-solid fa-clock"></i> RENTAL</button>
+    </div></div>
+    <div id="accountsGrid" class="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2.5 sm:gap-4 pt-1"></div>
+    <div id="emptyState" class="hidden text-center py-12 glass-card rounded-2xl border border-white/10 px-4"><i class="fa-solid fa-box-open text-4xl text-slate-600 mb-3"></i><h4 class="text-sm font-bold text-slate-300">Stok Belum Tersedia</h4><p class="text-xs text-slate-500 mt-1">Belum ada akun tersedia dalam kategori ini.</p></div>
+  </section>
+
+  <!-- PENGUMUMAN -->
+  <section id="pageAnnouncements" class="page-section space-y-4">
+    <div id="announcementList" class="space-y-3"><div class="announcement-card text-center text-xs text-slate-400">Memuat pengumuman...</div></div>
+  </section>
+
+  <!-- PROFIL -->
+  <section id="pageProfile" class="page-section -mx-4 -mt-4 min-h-[calc(100vh-90px)] bg-slate-900 space-y-0">
+    <!-- Header profil mengikuti referensi -->
+    <div class="sticky top-0 z-20 flex items-center justify-between px-4 py-4 bg-slate-950 border-b border-white/10">
+      <h2 class="text-lg font-extrabold text-white flex items-center gap-2.5">
+        <i class="fa-solid fa-circle-user text-brand-400 text-xl"></i>
+        Profil Akun
+      </h2>
+      <button type="button" onclick="showPage('home')" aria-label="Tutup profil" class="w-10 h-10 rounded-2xl bg-white/5 hover:bg-white/10 text-slate-300 flex items-center justify-center">
+        <i class="fa-solid fa-xmark text-lg"></i>
+      </button>
+    </div>
+
+    <!-- TAMPILAN BELUM LOGIN (WARNA MENYATU DENGAN TEMA GELAP) -->
+    <div id="profileGuestView" class="min-h-[calc(100vh-170px)] px-5 flex items-center justify-center">
+      <div class="w-full max-w-sm bg-slate-800/50 border border-white/10 backdrop-blur-md rounded-3xl p-7 shadow-xl text-center space-y-5">
+        <p class="text-slate-300 text-base font-medium">
+          Sign in with Google to access banking features
+        </p>
+        <button id="profileLoginBtn" type="button" onclick="loginWithGoogle()" class="w-full py-3.5 px-5 bg-white/5 hover:bg-white/10 border border-white/15 active:scale-[0.98] transition-all rounded-2xl flex items-center justify-center gap-3.5 shadow-sm">
+          <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24">
+            <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
+            <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z"/>
+            <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z"/>
+            <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z"/>
+          </svg>
+          <span class="text-white font-semibold text-base tracking-tight">Login With Google</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- TAMPILAN SUDAH LOGIN (SEMUA MENU MUNCUL DI SINI) -->
+    <div id="profileLoggedInView" class="hidden profile-content px-5 pt-5 pb-8 space-y-3">
+      <!-- Kartu pengguna -->
+      <div class="flex items-center gap-3.5 bg-white/5 border border-white/10 p-3.5 rounded-2xl">
+        <img id="profilePagePhoto" src="https://ui-avatars.com" referrerpolicy="no-referrer" class="w-14 h-14 rounded-full border-2 border-brand-500 object-cover shrink-0" alt="Foto profil">
+        <div class="min-w-0 flex-1">
+          <h3 id="profilePageName" class="text-base font-extrabold text-white truncate"></h3>
+          <p id="profilePageEmail" class="text-xs text-slate-400 truncate"></p>
+        </div>
+      </div>
+
+      <!-- Kartu X-NAS -->
+      <div id="profilePagePointsCard" class="hidden bg-gradient-to-br from-amber-500/15 via-slate-800/80 to-slate-900 border border-amber-500/30 p-4 rounded-2xl space-y-2.5">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-xl bg-amber-500/20 border border-amber-500/30 flex items-center justify-center text-amber-400 shrink-0"><i class="fa-solid fa-coins text-base"></i></div>
+            <div>
+              <p class="text-[11px] font-bold text-amber-300/80 uppercase tracking-wider">X-NAS POIN</p>
+              <p id="profilePagePoints" class="text-[12px] font-black text-white leading-none mt-0.5">0</p>
+            </div>
+          </div>
+          <button type="button" onclick="window.open('https://wa.me('Halo admin saya ingin menukarkan Saldo X-nas Point saya\n\nNama: '+(document.getElementById('profilePageName')?.textContent||'')+'\nEmail yang berisi point: '+(document.getElementById('profilePageEmail')?.textContent||'')+'\nJumlah point saya: '+(document.getElementById('profilePagePoints')?.textContent||'0')),'_blank')" class="bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-extrabold px-3 py-2 rounded-xl transition-all flex items-center gap-1.5 shadow-lg active:scale-95 shrink-0"><i class="fa-solid fa-dollar-sign"></i> Tukar X-nas Poin</button>
+        </div>
+        <p class="text-xs text-slate-300 leading-relaxed pt-2 border-t border-white/10">Belanja min Rp650.000 untuk mendapatkan X-Nas Poin. Kumpulkan poinnya dan tukar dengan bonus, Diamond gratis bahkan akun gratis. Event dapat berakhir dalam waktu dekat!</p>
+      </div>
+
+      <!-- ================= KATEGORI: KAMI ================= -->
+      <p class="text-[11px] font-bold text-slate-400 uppercase tracking-wider mt-4 mb-2 px-1">Kami</p>
+
+      <div class="bg-slate-900/60 border border-white/10 rounded-2xl overflow-hidden divide-y divide-white/5">
+        <!-- 1. Info Box -->
+        <a href="LINK_SALURAN_WA_KAMU" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-4 py-3.5 hover:bg-white/5 transition-all group">
+          <div class="flex items-center gap-3">
+            <div class="w-8 h-8 rounded-xl bg-brand-500/15 text-brand-400 flex items-center justify-center">
+              <i class="fa-solid fa-bullhorn text-sm"></i>
+            </div>
+            <div>
+              <p class="text-xs font-bold text-white group-hover:text-brand-400">Info Box</p>
+              <p class="text-[11px] text-slate-400">Gabung saluran WhatsApp resmi</p>
+            </div>
+          </div>
+          <i class="fa-solid fa-chevron-right text-xs text-slate-500"></i>
+        </a>
+
+        <!-- 2. Chat Admin -->
+        <a href="https://wa.me" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-4 py-3.5 hover:bg-white/5 transition-all group">
+          <div class="flex items-center gap-3">
+            <div class="w-8 h-8 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center">
+              <i class="fa-brands fa-whatsapp text-base"></i>
+            </div>
+            <div>
+              <p class="text-xs font-bold text-white group-hover:text-emerald-400">Chat Admin</p>
+              <p class="text-[11px] text-slate-400">Hubungi admin via WhatsApp</p>
+            </div>
+          </div>
+          <i class="fa-solid fa-chevron-right text-xs text-slate-500"></i>
+        </a>
+      </div>
+
+    <!-- ================= KATEGORI: TOP UP ================= -->
+    <p class="text-[11px] font-bold text-slate-400 uppercase tracking-wider mt-4 mb-2 px-1">Top Up</p>
+
+    <div class="bg-slate-900/60 border border-white/10 rounded-2xl overflow-hidden divide-y divide-white/5">
+        <!-- 1. Top Up Game (Semua Game) -->
+        <a href="https://reyzixx-storetopup.my.id" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-4 py-3.5 hover:bg-white/5 transition-all group">
+            <div class="flex items-center gap-3">
+                <img src="https://cdn.phototourl.com/anon/2026-12-19-a97a2ede-23b0-468a-acbd-d37ee4b30cf0.jpg" alt="Top Up Game" class="w-8 h-8 rounded-xl object-cover shrink-0">
+                <div>
+                    <p class="text-xs font-bold text-white group-hover:text-red-500">Top Up Game</p>
+                    <p class="text-[11px] text-slate-400">Top Up Game murah #1 Indonesia</p>
+                </div>
+            </div>
+            <i class="fa-solid fa-chevron-right text-xs text-slate-500"></i>
+        </a>
+
+        <!-- 2. Top Up Free Fire -->
+        <a href="https://reyzixx-storetopup.my.id/id/free-fire" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-4 py-3.5 hover:bg-white/5 transition-all group">
+            <div class="flex items-center gap-3">
+                <img src="https://cdn.phototourl.com/anon/2026-12-19-fdf250a0-86c9-48e2-af52-9b1d575eacf9.jpg" alt="Top Up Free Fire" class="w-8 h-8 rounded-xl object-cover shrink-0">
+                <div>
+                    <p class="text-xs font-bold text-white group-hover:text-amber-400">Top Up Free Fire</p>
+                    <p class="text-[11px] text-slate-400">Isi Diamond Free Fire</p>
+                </div>
+            </div>
+            <i class="fa-solid fa-chevron-right text-xs text-slate-500"></i>
+        </a>
+
+        <!-- 3. Top Up Mobile Legends -->
+        <a href="https://reyzixx-storetopup.my.id/id/MLBB" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-4 py-3.5 hover:bg-white/5 transition-all group">
+            <div class="flex items-center gap-3">
+                <img src="https://cdn.phototourl.com/anon/2026-12-19-3293d310-274b-45a1-b482-02e6c061d21d.jpg" alt="Top Up Mobile Legends" class="w-8 h-8 rounded-xl object-cover shrink-0">
+                <div>
+                    <p class="text-xs font-bold text-white group-hover:text-sky-400">Top up Mobile Legends</p>
+                    <p class="text-[11px] text-slate-400">Diamond Mobile Legends</p>
+                </div>
+            </div>
+            <i class="fa-solid fa-chevron-right text-xs text-slate-500"></i>
+        </a>
+    </div>
+
+    <!-- ================= KATEGORI: E-MONEY & E-TOLL ================= -->
+    <p class="text-[11px] font-bold text-slate-400 uppercase tracking-wider mt-4 mb-2 px-1">E-Money &amp; E-Toll</p>
+
+    <div class="bg-slate-900/60 border border-white/10 rounded-2xl overflow-hidden divide-y divide-white/5">
+        <!-- Template Box 1 -->
+        <a href="https://reyzixx-storetopup.my.id/id/dana" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-4 py-3.5 hover:bg-white/5 transition-all group">
+            <div class="flex items-center gap-3">
+                <img src="https://cdn.phototourl.com/anon/2026-12-19-d8ca18f1-e3bb-4e88-af7d-85dabb6c77e5.png" alt="Item 1" class="w-8 h-8 rounded-xl object-cover shrink-0">
+                <div>
+                    <p class="text-xs font-bold text-white group-hover:text-sky-400">Top Up Dana</p>
+                    <p class="text-[11px] text-slate-400">Top up saldo dana</p>
+                </div>
+            </div>
+            <i class="fa-solid fa-chevron-right text-xs text-slate-500"></i>
+        </a>
+
+        <!-- Template Box 2 -->
+        <a href="https://reyzixx-storetopup.my.id/id/grab-customer" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-4 py-3.5 hover:bg-white/5 transition-all group">
+            <div class="flex items-center gap-3">
+                <img src="https://cdn.phototourl.com/anon/2026-12-19-16b8c5a8-6b3d-4b8c-a47c-450844a182c8.png" alt="Item 2" class="w-8 h-8 rounded-xl object-cover shrink-0">
+                <div>
+                    <p class="text-xs font-bold text-white group-hover:text-sky-400">Grab</p>
+                    <p class="text-[11px] text-slate-400">Grab customer</p>
+                </div>
+            </div>
+            <i class="fa-solid fa-chevron-right text-xs text-slate-500"></i>
+        </a>
+
+        <!-- Template Box 3 -->
+        <a href="https://reyzixx-storetopup.my.id/id/mandiri" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-4 py-3.5 hover:bg-white/5 transition-all group">
+            <div class="flex items-center gap-3">
+                <img src="https://cdn.phototourl.com/anon/2026-12-19-37ee37e6-2f77-408f-bb6d-fde4295deb08.png" alt="Item 3" class="w-8 h-8 rounded-xl object-cover shrink-0">
+                <div>
+                    <p class="text-xs font-bold text-white group-hover:text-sky-400">E-Toll Mandiri</p>
+                    <p class="text-[11px] text-slate-400">Top up e-toll mandiri</p>
+                </div>
+            </div>
+            <i class="fa-solid fa-chevron-right text-xs text-slate-500"></i>
+        </a>
+
+        <!-- Template Box 4 -->
+        <a href="https://reyzixx-storetopup.my.id/id/brizzi" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-4 py-3.5 hover:bg-white/5 transition-all group">
+            <div class="flex items-center gap-3">
+                <img src="https://cdn.phototourl.com/anon/2026-12-19-3e18b05c-02dd-444d-a6fd-b3df75a59b0e.png" alt="Item 4" class="w-8 h-8 rounded-xl object-cover shrink-0">
+                <div>
+                    <p class="text-xs font-bold text-white group-hover:text-sky-400">E-Toll Brizzi</p>
+                    <p class="text-[11px] text-slate-400">Top Up Saldo e-toll bri</p>
+                </div>
+            </div>
+            <i class="fa-solid fa-chevron-right text-xs text-slate-500"></i>
+        </a>
+    </div>
+
+    <!-- ================= KATEGORI: TAGIHAN & DATA ================= -->
+    <p class="text-[11px] font-bold text-slate-400 uppercase tracking-wider mt-4 mb-2 px-1">Tagihan &amp; Data</p>
+
+    <div class="bg-slate-900/60 border border-white/10 rounded-2xl overflow-hidden divide-y divide-white/5">
+        <!-- Template Box 1 -->
+        <a href="https://reyzixx-storetopup.my.id/id/token-pln" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-4 py-3.5 hover:bg-white/5 transition-all group">
+            <div class="flex items-center gap-3">
+                <img src="https://cdn.phototourl.com/anon/2026-12-19-310919d2-bd00-416f-bf9f-7b4c93e0b4fa.png" alt="Tagihan 1" class="w-8 h-8 rounded-xl object-cover shrink-0">
+                <div>
+                    <p class="text-xs font-bold text-white group-hover:text-emerald-400">Token PLN</p>
+                    <p class="text-[11px] text-slate-400">Isi token PLN</p>
+                </div>
+            </div>
+            <i class="fa-solid fa-chevron-right text-xs text-slate-500"></i>
+        </a>
+
+        <!-- Template Box 2 -->
+        <a href="https://reyzixx-storetopup.my.id/id/data-telkomsel" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-4 py-3.5 hover:bg-white/5 transition-all group">
+            <div class="flex items-center gap-3">
+                <img src="https://cdn.phototourl.com/anon/2026-12-19-4d78421d-ee00-4667-b372-e26e4fa0a870.png" alt="Tagihan 2" class="w-8 h-8 rounded-xl object-cover shrink-0">
+                <div>
+                    <p class="text-xs font-bold text-white group-hover:text-emerald-400">Telkomsel</p>
+                    <p class="text-[11px] text-slate-400">Paket Data Telkomsel</p>
+                </div>
+            </div>
+            <i class="fa-solid fa-chevron-right text-xs text-slate-500"></i>
+        </a>
+
+        <!-- Template Box 3 -->
+        <a href="https://reyzixx-storetopup.my.id/id/data-byu" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-4 py-3.5 hover:bg-white/5 transition-all group">
+            <div class="flex items-center gap-3">
+                <img src="https://cdn.phototourl.com/anon/2026-12-19-23d799ae-ee74-4e5d-ac46-73c5d243d02e.png" alt="Tagihan 3" class="w-8 h-8 rounded-xl object-cover shrink-0">
+                <div>
+                    <p class="text-xs font-bold text-white group-hover:text-emerald-400">By.u</p>
+                    <p class="text-[11px] text-slate-400">Paket Data By.u</p>
+                </div>
+            </div>
+            <i class="fa-solid fa-chevron-right text-xs text-slate-500"></i>
+        </a>
+
+        <!-- Template Box 4 -->
+        <a href="https://reyzixx-storetopup.my.id/id/voucher-axis" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-4 py-3.5 hover:bg-white/5 transition-all group">
+            <div class="flex items-center gap-3">
+                <img src="https://res.cloudinary.com/h4wxtwez/image/upload/v1797700408/1197037.png" alt="Tagihan 4" class="w-8 h-8 rounded-xl object-cover shrink-0">
+                <div>
+                    <p class="text-xs font-bold text-white group-hover:text-emerald-400">Axis</p>
+                    <p class="text-[11px] text-slate-400">Voucer Axis</p>
+                </div>
+            </div>
+            <i class="fa-solid fa-chevron-right text-xs text-slate-500"></i>
+        </a>
+    </div>
+
+<div id="profileAdminAction" class="hidden">
+    <button onclick="logoutUser()" class="w-full py-3 rounded-2xl bg-red-500/10 hover:bg-red-500/20 border border-red-500/30 text-red-400 hover:text-red-300 text-xs font-extrabold transition-all flex items-center justify-center gap-2 active:scale-95"><i class="fa-solid fa-right-from-bracket"></i><span>Keluar</span></button>
+</div>
+<div id="profileUserAction" class="hidden">
+    <button onclick="logoutUser()" class="w-full py-3 rounded-2xl bg-red-500/10 hover:bg-red-500/20 border border-red-500/30 text-red-400 hover:text-red-300 text-xs font-extrabold transition-all flex items-center justify-center gap-2 active:scale-95"><i class="fa-solid fa-right-from-bracket"></i><span>Keluar</span></button>
+</div>
+      </div>
+    </div>
+  </section>
+</main>
+<nav class="bottom-nav" aria-label="Navigasi utama">
+  <button type="button" data-page="home" class="active" onclick="showPage('home')"><i class="fa-solid fa-house"></i><span>Beranda</span></button>
+  <button type="button" data-page="stock" onclick="showPage('stock')"><i class="fa-solid fa-boxes-stacked"></i><span>Stok</span></button>
+  <button type="button" data-page="announcements" onclick="showPage('announcements')"><i class="fa-solid fa-bullhorn"></i><span>Informasi</span></button>
+  <button type="button" data-page="profile" onclick="showPage('profile')"><i class="fa-solid fa-user"></i><span>Profil</span></button>
+</nav>
+
+<footer class="hidden mt-12 sm:mt-16 bg-[#05080e] border-t border-white/10 py-6 sm:py-8 text-center text-xs text-slate-400">
+<div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4">
+<div class="flex items-center gap-2">
+<img src="https://cdn.phototourl.com/member/2026-11-23-f1f728ca-8db6-4ced-b5fb-e977a652a8ae.jpg" class="w-6 h-6 rounded-full border border-brand-500" alt="Logo" onerror="this.src='https://placehold.co/100x100/4f46e5/ffffff?text=REY'">
+<span class="font-extrabold text-white font-rajdhani tracking-wider text-base">Reyzix.Str</span>
+<span class="text-slate-500">&copy; 2026. All rights reserved.</span>
+</div>
+<div class="flex items-center gap-4 text-xs font-semibold">
+<a href="https://wa.me/6285355108535" target="_blank" class="hover:text-brand-400 transition flex items-center gap-1.5">
+<i class="fa-brands fa-whatsapp text-emerald-400 text-sm"></i> WhatsApp Admin
+</a>
+<span class="text-slate-700">•</span>
+<a href="https://whatsapp.com/channel/0029VbD1QwQEQIarbGt38H07" target="_blank" class="hover:text-brand-400 transition flex items-center gap-1.5">
+<i class="fa-solid fa-bullhorn text-amber-400 text-xs"></i> Saluran WA
+</a>
+</div>
+</div>
+</footer>
+
+<!-- MODAL 1: ACCOUNT DETAIL VIEW -->
+<div id="detailModal" class="fixed inset-0 bg-black/85 backdrop-blur-md z-50 flex items-center justify-center hidden transition-opacity duration-300 overflow-y-auto">
+<div class="glass-card w-full h-full min-h-screen overflow-y-auto shadow-2xl relative flex flex-col border-0 animate-modal-pop">
+
+<!-- Modal Header -->
+<div class="sticky top-0 bg-slate-950/95 border-b border-white/10 px-3.5 sm:px-4 pt-12 pb-3 sm:py-3 flex items-center justify-between z-10 backdrop-blur-md">
+<div class="flex items-center gap-1.5 text-xs sm:text-sm font-bold tracking-wide overflow-hidden leading-none">
+    <a href="https://www.reyzixstr15.my.id" class="text-slate-400 hover:text-white hover:underline shrink-0 transition">
+        Home
+    </a>
+    <span class="text-slate-600 shrink-0">&gt;</span>
+    <span id="detailTitleHeader" class="text-slate-400 font-bold truncate max-w-[180px] sm:max-w-xs translate-y-[0.5px]">
+        Detail Akun
+    </span>
+</div>
+<button onclick="closeDetailModal()" class="text-slate-400 hover:text-white bg-slate-800/80 hover:bg-slate-700 w-7 h-7 sm:w-8 sm:h-8 rounded-full flex items-center justify-center transition">
+<i class="fa-solid fa-xmark text-xs sm:text-sm"></i>
+</button>
+</div>
+
+<!-- Modal Content Body -->
+<div class="p-3.5 sm:p-5 space-y-3.5 sm:space-y-4">
+<!-- Image Gallery Carousel -->
+<div class="relative bg-black rounded-xl overflow-hidden border border-white/10 aspect-[16/10] sm:aspect-[16/10] group">
+<img id="carouselImage" src="" alt="Detail Akun" class="w-full h-full object-cover transition-all duration-300">
+
+<!-- Controls -->
+<button id="prevImgBtn" onclick="prevImage()" class="absolute left-2 top-1/2 -translate-y-1/2 bg-black/70 hover:bg-brand-600 text-white w-8 h-8 rounded-full flex items-center justify-center transition border border-white/20">
+<i class="fa-solid fa-chevron-left text-xs"></i>
+</button>
+<button id="nextImgBtn" onclick="nextImage()" class="absolute right-2 top-1/2 -translate-y-1/2 bg-black/70 hover:bg-brand-600 text-white w-8 h-8 rounded-full flex items-center justify-center transition border border-white/20">
+<i class="fa-solid fa-chevron-right text-xs"></i>
+</button>
+
+<!-- Full Image Button -->
+<button onclick="openFullImage()" class="absolute bottom-2 right-2 bg-black/80 hover:bg-brand-600 text-white text-[10px] px-2.5 py-1 rounded-md border border-white/10 font-bold flex items-center gap-1.5 transition cursor-pointer">
+  <i class="fa-solid fa-expand"></i>
+  <span>Gambar penuh</span>
+</button>
+</div>
+
+<!-- Thumbnails Strip -->
+<div id="thumbnailsContainer" class="flex items-center gap-2 overflow-x-auto pb-1 scrollbar-none">
+<!-- Dynamic Thumbnails -->
+</div>
+
+<!-- Title & Price Box -->
+<div class="space-y-2">
+<div class="flex items-start justify-between gap-3">
+<div class="space-y-1">
+<h2 id="detailTitle" class="text-base sm:text-xl font-black text-white font-rajdhani tracking-wide">
+-
+</h2>
+<!-- Status Akun Label -->
+<div class="flex items-center gap-2 flex-wrap">
+<span class="text-xs text-slate-400 font-medium">ㅤ</span>
+<span id="detailStatusBadge" class="text-xs px-2.5 py-0.5 rounded-md font-bold uppercase tracking-wider flex items-center gap-1">
+-
+</span>
+</div>
+
+</div>
+<div class="text-right shrink-0">
+<span class="text-[10px] text-slate-400 block font-semibold"></span>
+<span id="detailPrice" class="text-base sm:text-xl font-black text-amber-400 font-rajdhani">
+Rp 0
+</span>
+</div>
+</div>
+</div>
+
+<!-- Description Specs -->
+<div class="space-y-1.5">
+<h4 class="text-base font-bold text-slate-300 uppercase tracking-wider flex items-center gap-1.5 font-rajdhani">
+<i class="text-brand-500"></i> 
+</h4>
+<div id="detailDescription" class="bg-slate-900/60 border border-white/10 p-3.5 rounded-xl text-xs sm:text-sm text-slate-300 leading-relaxed whitespace-pre-line min-h-[80px]">
+-
+</div>
+</div>
+<!-- Profile & Quote Box -->
+<div class="bg-slate-900/60 border border-white/10 p-4 rounded-xl space-y-4">
+  
+  <!-- Bagian Atas: Foto Profil & Nama -->
+  <div class="flex items-center gap-3">
+    <img 
+      src="https://cdn.phototourl.com/member/2026-11-20-7d9c1319-ec36-46bb-bac6-132c959af6e9.jpg" 
+      alt="King Ranas" 
+      class="w-11 h-11 rounded-full object-cover border border-white/20 shrink-0"
+    />
+    <div>
+      <h4 class="text-sm sm:text-base font-bold text-white font-rajdhani tracking-wide">
+        Ranas
+      </h4>
+    </div>
+  </div>
+
+  <!-- Bagian Bawah: Teks Kutipan dengan Jarak -->
+  <div class="pt-1 text-xs sm:text-sm text-slate-300 leading-relaxed whitespace-pre-line">Selamat Bertransaksi King,
+Beli epep saja mikir berkali-kali biar tidak ketipu, masa pilih pasangan asal percaya janji palsu
+
+# Kumpulkan  X-nas  poin  mu</div>
+
+</div>
+<!-- Share Product Link Button -->
+<div class="pt-1">
+<button id="shareProductBtn" type="button" onclick="shareProductLink()"
+class="w-full bg-slate-800 hover:bg-slate-700 active:scale-[0.99] text-white font-bold py-3.5 px-4 rounded-xl border border-white/10 flex items-center justify-center gap-2 text-xs sm:text-sm transition-all">
+<i class="fa-solid fa-share"></i> Salin Link Produk
+</button>
+</div>
+
+<!-- Buy Action Button -->
+<div id="buyActionContainer" class="pt-1 flex flex-col gap-3.5">
+<a id="detailBuyBtn" href="#" target="_blank" style="background-color: #2563eb !important;"
+class="w-full active:scale-[0.99] text-white font-extrabold py-3 px-4 rounded-xl border border-white/10 shadow-lg flex items-center justify-center gap-2 text-xs sm:text-sm transition-all">
+<i class="fa-brands fa-whatsapp"></i> Beli Sekarang Via Whatsapp
+</a>
+</div>
+</div>
+
+
+</select>
+</div>
+
+
+</button>
+</div>
+
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- MODAL 3: ADMIN MANAGEMENT PANEL -->
+<div id="adminPanelModal" class="fixed inset-0 bg-slate-950 z-50 flex flex-col hidden overflow-y-auto">
+    <div class="bg-slate-950 w-full min-h-full relative flex flex-col">
+
+<!-- Sticky Admin Header -->
+<div class="sticky top-0 bg-slate-950 border-b border-white/10 px-4 py-3 flex items-center justify-between z-10">
+<div class="flex items-center gap-2">
+<i class="fa-solid fa-sliders text-brand-500 text-base sm:text-lg"></i>
+<h3 class="text-sm sm:text-base font-bold text-white font-rajdhani">Panel Pengelola Reyzix.Str</h3>
+</div>
+<button onclick="closeModal('adminPanelModal')" class="text-slate-400 hover:text-white bg-slate-800/80 w-7 h-7 sm:w-8 sm:h-8 rounded-full flex items-center justify-center">
+<i class="fa-solid fa-xmark text-xs sm:text-sm"></i>
+</button>
+</div>
+
+<div class="p-3.5 sm:p-5 space-y-4 sm:space-y-5">
+<!-- Admin Navigation Tabs -->
+<div class="flex border-b border-white/10 text-xs font-bold overflow-x-auto scrollbar-none">
+<button onclick="switchAdminTab('list')" id="tabListBtn" class="admin-tab active border-b-2 border-brand-500 text-brand-400 px-3.5 py-2.5 whitespace-nowrap">
+<i class="fa-solid fa-list-check mr-1"></i> Kelola & Daftar Akun
+</button>
+<button onclick="switchAdminTab('posting')" id="tabPostBtn" class="admin-tab shrink-0 inline-flex items-center border-b-2 border-transparent text-slate-400 hover:text-white px-3.5 py-2.5 whitespace-nowrap">
+  <i class="fa-solid fa-plus-circle mr-1.5"></i>Tambah Akun Baru
+</button>
+<button onclick="switchAdminTab('banners')" id="tabBannerBtn" class="admin-tab border-b-2 border-transparent text-slate-400 hover:text-white px-3.5 py-2.5 whitespace-nowrap">
+<i class="fa-solid fa-images mr-1"></i> Kelola Banner
+</button>
+
+<button onclick="switchAdminTab('pointLogs')" id="tabPointLogsBtn" class="admin-tab border-b-2 border-transparent text-slate-400 hover:text-white px-3.5 py-2.5 whitespace-nowrap">
+  <i class="fa-solid fa-receipt mr-1"></i> Struk Poin
+</button>
+<button onclick="switchAdminTab('announcements')" id="tabAnnouncementsBtn" class="admin-tab border-b-2 border-transparent text-slate-400 hover:text-white px-3.5 py-2.5 whitespace-nowrap"><i class="fa-solid fa-bullhorn mr-1"></i> Pengumuman</button>
+</div>
+
+<!-- TAB 0: DAFTAR & KELOLA AKUN (ADMIN ONLY) -->
+<div id="adminTabList" class="space-y-3">
+<div id="adminAccountList" class="space-y-2.5 pr-1">
+<!-- Populated by JS -->
+</div>
+</div>
+
+<!-- TAB 1: FORM POSTING AKUN -->
+<div id="adminTabPosting" class="hidden space-y-4">
+<h4 id="formPostTitle" class="text-xs font-bold text-slate-300 uppercase tracking-wider font-rajdhani">Posting akun</h4>
+
+<form onsubmit="handleSaveAccount(event)" class="space-y-3 bg-slate-950/80 p-3.5 sm:p-4 rounded-xl border border-white/10">
+<input type="hidden" id="formAccountId" value="">
+
+<div>
+<label class="block text-xs text-slate-300 font-medium mb-1">Judul Akun</label>
+<input type="text" id="formTitle" required placeholder="FF OPM #15" class="w-full bg-slate-950 border border-white/10 text-xs rounded-xl px-3 py-2.5 text-white focus:outline-none focus:border-brand-500">
+</div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div>
+<label class="block text-xs text-slate-300 font-medium mb-1">Kategori</label>
+<select id="formCategory" required class="w-full bg-slate-950 border border-white/10 text-xs rounded-xl px-3 py-2.5 text-white focus:outline-none focus:border-brand-500">
+<option value="FF 100-2JT">FF 100-2JT</option>
+<option value="FF 2JT-10JT">FF 2JT-10JT</option>
+<option value="FREE FIRE SULTAN">FREE FIRE SULTAN</option>
+<option value="GAME LAIN">GAME LAIN</option>
+<option value="RENTAL">RENTAL</option>
+</select>
+</div>
+
+<div>
+<label class="block text-xs text-slate-300 font-medium mb-1">Harga*</label>
+<input type="text" id="formPrice" required placeholder="Masukkan harga" class="w-full bg-slate-950 border border-white/10 text-xs rounded-xl px-3 py-2.5 text-white focus:outline-none focus:border-brand-500">
+</div>
+</div>
+
+<div>
+<label class="block text-xs text-slate-300 font-medium mb-1">Status Akun</label>
+<select id="formStatus" required class="w-full bg-slate-950 border border-white/10 text-xs rounded-xl px-3 py-2.5 text-white focus:outline-none focus:border-brand-500">
+<option value="READY">READY</option>
+<option value="SOLD">SOLD</option>
+</select>
+</div>
+
+<div>
+  <label class="block text-xs text-slate-300 font-medium mb-1">Upload Foto Spek Akun *</label>
+  <textarea id="formImages" required rows="2" placeholder="Link URL foto akan otomatis terisi di sini..." class="w-full bg-slate-950 border border-white/10 text-xs rounded-xl px-3 py-2 text-white focus:outline-none focus:border-brand-500"></textarea>
+  <p id="uploadStatus" class="text-[10px] text-slate-400 mt-1">
+    Pilih foto dari galeri, link akan terisi otomatis (dipisahkan koma jika lebih dari satu).
+  </p>
+</div>
+<div>
+<label class="block text-xs text-slate-300 font-medium mb-1">Spesifikasi</label>
+<textarea id="formDescription" required rows="4" placeholder="Detail Vault, Emote." class="w-full bg-slate-950 border border-white/10 text-xs rounded-xl px-3 py-2 text-white focus:outline-none focus:border-brand-500"></textarea>
+</div>
+
+<div class="flex items-center gap-2 pt-2">
+<button type="submit" id="saveAccountBtn" class="flex-1 bg-brand-600 hover:bg-brand-700 text-white font-bold py-2.5 rounded-xl text-xs transition shadow-md flex items-center justify-center gap-1.5">
+<i class="fa-solid fa-cloud-arrow-up"></i>Posting Akun
+</button>
+<button type="button" onclick="resetAccountForm()" class="bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-bold px-3 py-2.5 rounded-xl transition">
+Reset
+</button>
+</div>
+</form>
+</div>
+
+<!-- TAB 2: KELOLA BANNER -->
+<div id="adminTabBanners" class="hidden space-y-4">
+<div class="flex items-center justify-between gap-2 border-b border-white/10 pb-2">
+<div>
+<h4 class="text-xs font-bold text-slate-300 uppercase tracking-wider font-rajdhani">Tambah & Kelola Banner</h4>
+<p class="text-[10px] text-amber-400 font-medium">
+Ukuran Rekomendasi: 1200 x 400 Pixel (Rasio 3:1)
+</p>
+</div>
+<button onclick="closeModal('adminPanelModal')" class="bg-red-500/10 hover:bg-red-500/20 border border-red-500/30 text-red-400 hover:text-red-300 text-xs font-bold px-2.5 py-1.5 rounded-xl transition flex items-center gap-1.5 active:scale-95 shrink-0" title="Kembali ke Utama">
+<i class="fa-solid fa-xmark text-xs"></i>
+<span class="hidden sm:inline">Tutup</span>
+</button>
+</div>
+
+<form onsubmit="handleSaveBanner(event)" class="space-y-3 bg-slate-950/80 p-3.5 sm:p-4 rounded-xl border border-white/10">
+<div>
+<label class="block text-xs text-slate-300 font-medium mb-1">Judul Banner</label>
+<input type="text" id="bannerTitleInput" placeholder="Masukkan judul" class="w-full bg-slate-900 border border-white/10 text-xs rounded-xl px-3 py-2 text-white focus:outline-none focus:border-brand-500">
+</div>
+<div>
+<label class="block text-xs text-slate-300 font-medium mb-1">Subjudul / Deskripsi Banner (Opsional)</label>
+<input type="text" id="bannerSubtitleInput" placeholder="Contoh: Dapatkan Akun Sultan Harga Terjangkau Bergaransi" class="w-full bg-slate-900 border border-white/10 text-xs rounded-xl px-3 py-2 text-white focus:outline-none focus:border-brand-500">
+</div>
+<div>
+<label class="block text-xs text-slate-300 font-medium mb-1">URL Foto / Gambar Banner</label>
+<input type="url" id="bannerImageInput" placeholder="https://example.com/foto-banner.jpg" class="w-full bg-slate-900 border border-white/10 text-xs rounded-xl px-3 py-2 text-white focus:outline-none focus:border-brand-500">
+<p class="text-[10px] text-slate-400 mt-1">
+Gunakan gambar beresolusi jelas agar tampilan tidak pecah.
+</p>
+</div>
+<button type="submit" class="w-full bg-brand-600 hover:bg-brand-700 text-white font-bold py-2.5 rounded-xl text-xs transition">
+<i class="fa-solid fa-plus mr-1"></i> Tambahkan Banner
+</button>
+</form>
+
+<div class="space-y-2">
+<h5 class="text-xs font-bold text-slate-400">Daftar Banner Aktif:</h5>
+<div id="adminBannerList" class="space-y-2">
+<!-- Banner List inserted via JS -->
+</div>
+</div>
+</div>
+<!-- TAB: PENGELOLAAN PENGUMUMAN -->
+<div id="adminTabAnnouncements" class="hidden space-y-4">
+  <div><h4 class="text-xs font-bold text-slate-200 uppercase">Buat Pengumuman</h4><p class="text-[10px] text-slate-400 mt-1">Teks biasa dan URL otomatis dibuat menjadi tautan yang bisa dibuka.</p></div>
+  <form onsubmit="saveAnnouncement(event)" class="space-y-3 bg-slate-950/80 p-3.5 rounded-xl border border-white/10">
+    <input id="announcementTitleInput" required maxlength="120" placeholder="Judul pengumuman" class="w-full bg-slate-900 border border-white/10 text-xs rounded-xl px-3 py-2.5 text-white">
+    <textarea id="announcementBodyInput" required rows="6" placeholder="Tulis isi pengumuman. Link https://... akan otomatis aktif." class="w-full bg-slate-900 border border-white/10 text-xs rounded-xl px-3 py-2.5 text-white"></textarea>
+    <button class="w-full bg-brand-600 text-white font-bold text-xs py-2.5 rounded-xl"><i class="fa-solid fa-paper-plane mr-1"></i> Terbitkan Pengumuman</button>
+  </form>
+  <div id="adminAnnouncementList" class="space-y-2"></div>
+</div>
+
+<!-- TAB STRUK POIN / MUTASI POIN (ADMIN ONLY) -->
+<div id="adminTabPointLogs" class="hidden space-y-3">
+  <div class="flex items-center justify-between">
+    <h4 class="text-xs font-bold text-slate-300 uppercase tracking-wider font-rajdhani">
+      Mutasi & Struk Poin
+    </h4>
+    <button onclick="loadPointLogs()" class="text-[11px] text-brand-400 hover:text-brand-300 flex items-center gap-1">
+      <i class="fa-solid fa-rotate-right"></i> Refresh
+    </button>
+  </div>
+
+  <!-- Kolom Pencarian Gmail Pembeli -->
+  <div class="relative">
+    <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+    <input 
+      type="text" 
+      id="searchPointLogInput" 
+      oninput="filterPointLogs()" 
+      placeholder="Cari Gmail pembeli..." 
+      class="w-full bg-slate-900/90 border border-slate-700/80 rounded-xl pl-8 pr-3 py-2 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-brand-500"
+    />
+  </div>
+
+  <!-- Daftar Mutasi Berderet ke Bawah (Gaya Mutasi DANA) -->
+  <div id="pointLogsListContainer" class="space-y-2 overflow-y-auto pr-1">
+    <p class="text-center text-xs text-slate-500 py-6">Memuat mutasi poin...</p>
+  </div>
+</div>
+<!-- MODAL DETAIL STRUK POIN (Muncul saat mutasi diklik) -->
+<div id="pointLogDetailModal" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+  <div class="bg-slate-900 border border-slate-700 rounded-2xl w-full max-w-sm p-5 shadow-2xl space-y-4">
+    <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+      <div class="flex items-center gap-2">
+        <div id="detailLogIcon" class="w-8 h-8 rounded-full flex items-center justify-center text-sm"></div>
+        <div>
+          <h3 class="text-sm font-bold text-white">Detail Struk Poin</h3>
+          <p class="text-[11px] text-slate-400" id="detailLogType">Transaksi Poin</p>
+        </div>
+      </div>
+      <button onclick="closePointLogDetail()" class="text-slate-400 hover:text-white text-sm">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <!-- Nominal Besar di Tengah -->
+    <div class="text-center py-2 bg-slate-950/60 rounded-xl border border-slate-800/80">
+      <p class="text-[11px] text-slate-400 mb-0.5">Nominal Transaksi</p>
+      <p id="detailLogNominal" class="text-xl font-extrabold tracking-wide"></p>
+    </div>
+
+    <!-- Rincian Data -->
+    <div class="space-y-2.5 text-xs">
+      <div class="flex justify-between gap-2">
+        <span class="text-slate-400">Email User</span>
+        <span id="detailLogEmail" class="text-white font-medium text-right break-all"></span>
+      </div>
+      <div class="flex justify-between gap-2">
+        <span class="text-slate-400">Waktu & Tanggal</span>
+        <span id="detailLogDate" class="text-slate-200 text-right"></span>
+      </div>
+      <div class="flex justify-between gap-2 pt-2 border-t border-slate-800">
+        <span class="text-slate-400">Saldo Akhir User</span>
+        <span id="detailLogBalanceAfter" class="text-brand-400 font-bold text-right"></span>
+      </div>
+    </div>
+
+    <button onclick="closePointLogDetail()" class="w-full bg-slate-800 hover:bg-slate-700 text-white text-xs font-semibold py-2.5 rounded-xl transition">
+      Tutup Struk
+    </button>
+  </div>
+</div>
+</div>
+</div>
+</div>
+<!-- MODAL DETAIL STRUK POIN (Muncul saat mutasi diklik) -->
+<div id="pointLogDetailModal" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+  <div class="bg-slate-900 border border-slate-700 rounded-2xl w-full max-w-sm p-5 shadow-2xl space-y-4">
+    <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+      <div class="flex items-center gap-2">
+        <div id="detailLogIcon" class="w-8 h-8 rounded-full flex items-center justify-center text-sm"></div>
+        <div>
+          <h3 class="text-sm font-bold text-white">Detail Struk Poin</h3>
+          <p class="text-[11px] text-slate-400" id="detailLogType">Transaksi Poin</p>
+        </div>
+      </div>
+      <button onclick="closePointLogDetail()" class="text-slate-400 hover:text-white text-sm">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <!-- Nominal Besar di Tengah -->
+    <div class="text-center py-2 bg-slate-950/60 rounded-xl border border-slate-800/80">
+      <p class="text-[11px] text-slate-400 mb-0.5">Nominal Transaksi</p>
+      <p id="detailLogNominal" class="text-xl font-extrabold tracking-wide"></p>
+    </div>
+
+    <!-- Rincian Data -->
+    <div class="space-y-2.5 text-xs">
+      <div class="flex justify-between gap-2">
+        <span class="text-slate-400">Email User</span>
+        <span id="detailLogEmail" class="text-white font-medium text-right break-all"></span>
+      </div>
+      <div class="flex justify-between gap-2">
+        <span class="text-slate-400">Waktu & Tanggal</span>
+        <span id="detailLogDate" class="text-slate-200 text-right"></span>
+      </div>
+      <div class="flex justify-between gap-2 pt-2 border-t border-slate-800">
+        <span class="text-slate-400">Saldo Akhir User</span>
+        <span id="detailLogBalanceAfter" class="text-brand-400 font-bold text-right"></span>
+      </div>
+    </div>
+
+    <button onclick="closePointLogDetail()" class="w-full bg-slate-800 hover:bg-slate-700 text-white text-xs font-semibold py-2.5 rounded-xl transition">
+      Tutup Struk
+    </button>
+  </div>
+</div>
+
+<!-- TOAST NOTIFICATION -->
+<div id="toast" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 glass-card border border-brand-500 text-white px-4 py-3 rounded-xl shadow-2xl flex items-center gap-3 max-w-xs">
+<i id="toastIcon" class="fa-solid fa-circle-info text-brand-400 text-lg"></i>
+<span id="toastMessage" class="text-xs font-semibold">Notifikasi</span>
+</div>
+
+<script type="module">
+import {
+initializeApp
+} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+import {
+getAnalytics
+} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-analytics.js";
+import {
+  initializeAuth, browserLocalPersistence, browserPopupRedirectResolver, signInAnonymously, GoogleAuthProvider, signInWithPopup, onAuthStateChanged, signOut
+} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
+import {
+  getFirestore, doc, setDoc, updateDoc,
+  deleteDoc, onSnapshot, collection
+  , deleteField, increment, getDoc, getDocs, addDoc, query, orderBy, limit
+} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
+
+// FIREBASE CREDENTIALS (SINKRONISASI ALL-DEVICE REALTIME)
+  const firebaseConfig = {
+    apiKey: "AIzaSyCjJ8utpA2wuUd5YpD1QBP9xGxadTJORTE",
+    authDomain: "reyzix-5ae78.firebaseapp.com",
+    projectId: "reyzix-5ae78",
+    storageBucket: "reyzix-5ae78.firebasestorage.app",
+    messagingSenderId: "1047852696402",
+    appId: "1:1047852696402:web:040c9923d55917567df08b",
+    measurementId: "G-5NPMV0R5WB"
+};
+
+
+// INITIALIZE FIREBASE INSTANCES
+const app = initializeApp(firebaseConfig);
+// Simpan sesi autentikasi di browser agar login Google tetap aktif setelah
+// halaman ditutup, dibuka kembali, atau di-refresh pada browser/perangkat yang sama.
+const auth = initializeAuth(app, {
+  persistence: [browserLocalPersistence],
+  popupRedirectResolver: browserPopupRedirectResolver
+});
+const db = getFirestore(app);
+
+// === GOOGLE LOGIN & ADMIN ACCESS ===
+const ADMIN_EMAILS = [
+  "raffakului@gmail.com",
+];
+const provider = new GoogleAuthProvider();
+
+window.loginWithGoogle = async function() {
+  try {
+    await signInWithPopup(auth, provider);
+  } catch (error) {
+    console.error("Gagal login:", error);
+    alert("Login gagal: " + error.message);
+  }
+};
+
+window.logoutUser = async function() {
+  try {
+    await signOut(auth);
+  } catch (error) {
+    console.error("Gagal logout:", error);
+  }
+};
+// Fungsi untuk memastikan user sudah login sebelum lanjut ke WhatsApp
+window.cekLoginSebelumBeli = async function(linkWhatsapp) {
+  const user = auth.currentUser;
+
+  // Jika sudah login dengan Google (bukan anonymous), langsung buka WhatsApp
+  if (user && !user.isAnonymous) {
+    window.open(linkWhatsapp, '_blank');
+  } else {
+    // Jika belum login, munculkan pesan & langsung buka pop-up Login Google
+    alert("Silakan login dengan akun Google terlebih dahulu sebelum membeli!");
+    try {
+      const result = await signInWithPopup(auth, provider);
+      // Jika berhasil login, otomatis langsung diarahkan ke WhatsApp
+      if (result.user) {
+        window.open(linkWhatsapp, '_blank');
+      }
+    } catch (error) {
+      console.error("Login dibatalkan atau gagal:", error);
+    }
+  }
+};
+
+let unsubscribeUserPoints = null;
+
+// Tunggu Firebase selesai memulihkan sesi tersimpan sebelum membuat sesi anonim.
+// Ini mencegah sesi anonim menimpa/mendahului sesi Google yang masih valid.
+let authStateInitialized = false;
+let resolveInitialAuthState;
+const initialAuthStateReady = new Promise((resolve) => {
+  resolveInitialAuthState = resolve;
+});
+
+onAuthStateChanged(auth, (user) => {
+  if (!authStateInitialized) {
+    authStateInitialized = true;
+    resolveInitialAuthState(user);
+  }
+  const loginBtn = document.getElementById("loginGoogleBtn");
+  const userProfile = document.getElementById("userProfile");
+  const userPhoto = document.getElementById("userPhoto");
+  const adminBadge = document.getElementById("adminBadge");
+    const guestView = document.getElementById('profileGuestView');
+  const loggedInView = document.getElementById('profileLoggedInView');
+
+  if (user && !user.isAnonymous) {
+    // Sudah login dengan Google: sembunyikan layar login tengah, tampilkan semua menu
+    if (guestView) guestView.classList.add('hidden');
+    if (loggedInView) loggedInView.classList.remove('hidden');
+  } else {
+    // Belum login Google (masih guest/anonim): tampilkan layar kosong + tombol tengah
+    if (guestView) guestView.classList.remove('hidden');
+    if (loggedInView) loggedInView.classList.add('hidden');
+  }
+  const kirimPoinBtn = document.getElementById("adminKirimPoinBtn");
+
+  const isAdminUser = !!user && !user.isAnonymous &&
+    ADMIN_EMAILS.includes((user.email || "").toLowerCase());
+  window.isAdminLoggedIn = isAdminUser;
+
+  if (unsubscribeUserPoints) {
+    unsubscribeUserPoints();
+    unsubscribeUserPoints = null;
+  }
+
+  if (user && !user.isAnonymous) {
+    loginBtn.classList.add("hidden");
+    userProfile.classList.remove("hidden");
+    userProfile.classList.add("flex");
+
+    const namaUser = user.displayName || user.email.split("@")[0];
+    const fotoUser = user.photoURL || `https://ui-avatars.com/api/?name=${encodeURIComponent(namaUser)}&background=random&color=fff`;
+
+    userPhoto.src = fotoUser;
+    const pp=document.getElementById('profilePagePhoto'), pn=document.getElementById('profilePageName'), pe=document.getElementById('profilePageEmail');
+    if(pp)pp.src=fotoUser;if(pn)pn.textContent=namaUser;if(pe)pe.textContent=user.email||'';
+    document.getElementById('profileLoginBtn')?.classList.add('hidden');
+    document.getElementById('profileUserAction')?.classList.toggle('hidden',isAdminUser);
+    document.getElementById('profileAdminAction')?.classList.toggle('hidden',!isAdminUser);
+
+    // Isi otomatis data ke dalam Modal Profil
+    const modalFoto = document.getElementById("modalUserPhoto");
+    const modalNama = document.getElementById("modalUserName");
+    const modalEmail = document.getElementById("modalUserEmail");
+    if (modalFoto) modalFoto.src = fotoUser;
+    if (modalNama) modalNama.textContent = namaUser;
+    if (modalEmail) modalEmail.textContent = user.email;
+
+    // Pantau Saldo X-nas Poin secara realtime dari Firestore
+    const emailKey = user.email.toLowerCase().trim();
+    const userPointsRef = doc(db, "rans_user_points", emailKey);
+    unsubscribeUserPoints = onSnapshot(userPointsRef, (snap) => {
+      const data = snap.exists() ? snap.data() : { points: 0 };
+      const modalPoin = document.getElementById("modalUserPoints");
+      const pagePoin = document.getElementById("profilePagePoints");
+      if (modalPoin) modalPoin.textContent = data.points ?? 0;
+      if (pagePoin) pagePoin.textContent = data.points ?? 0;
+      document.getElementById("profilePagePointsCard")?.classList.remove("hidden");
+    });
+
+    // Admin dikenali otomatis berdasarkan Gmail Google yang sedang login.
+    if (isAdminUser) {
+      adminBadge.classList.remove("hidden");
+      adminBadge.classList.add("flex");
+      if (kirimPoinBtn) {
+        kirimPoinBtn.classList.remove("hidden");
+        kirimPoinBtn.classList.add("flex");
+      }
+      if (window.accounts.length) renderAdminAccountList();
+      if (window.banners.length) renderAdminBannerList();
+    } else {
+      adminBadge.classList.add("hidden");
+      adminBadge.classList.remove("flex");
+      if (kirimPoinBtn) {
+        kirimPoinBtn.classList.add("hidden");
+        kirimPoinBtn.classList.remove("flex");
+      }
+      closeModal('adminPanelModal');
+    }
+  } else {
+    window.isAdminLoggedIn = false;
+    loginBtn.classList.remove("hidden");
+    const pp=document.getElementById('profilePagePhoto'), pn=document.getElementById('profilePageName'), pe=document.getElementById('profilePageEmail');
+    if(pp)pp.src="https://ui-avatars.com" + "/api/?name=G&length=1&background=ffffff&color=dc2626&bold=true";if(pn)pn.textContent='';if(pe)pe.textContent='';
+    document.getElementById('profileLoginBtn')?.classList.remove('hidden');
+    document.getElementById('profilePagePointsCard')?.classList.add('hidden');
+    if (document.getElementById('profilePagePoints')) document.getElementById('profilePagePoints').textContent = '0';
+    document.getElementById('profileUserAction')?.classList.add('hidden');document.getElementById('profileAdminAction')?.classList.add('hidden');
+    userProfile.classList.add("hidden");
+    userProfile.classList.remove("flex");
+    closeModal('adminPanelModal');
+
+    adminBadge.classList.add("hidden");
+    adminBadge.classList.remove("flex");
+    if (kirimPoinBtn) {
+      kirimPoinBtn.classList.add("hidden");
+      kirimPoinBtn.classList.remove("flex");
+    }
+  }
+});
+
+// Fungsi Admin Kirim Saldo X-nas Poin ke Email Pembeli
+window.kirimReyPoinKeUser = async function(e) {
+  e.preventDefault();
+  const emailInput = document.getElementById("inputEmailPoin");
+  const jumlahInput = document.getElementById("inputJumlahPoin");
+  const email = emailInput.value.toLowerCase().trim();
+  const jumlah = Number(jumlahInput.value.trim());
+
+  if (!email || !email.includes("@")) {
+    alert("Masukkan email Google pembeli yang valid!");
+    return;
+  }
+  if (!jumlah || isNaN(jumlah)) {
+    alert("Masukkan jumlah poin yang valid!");
+    return;
+  }
+
+  try {
+    const targetRef = doc(db, "rans_user_points", email);
+    
+    // 1. Ambil data saldo saat ini dari database
+    const snap = await getDoc(targetRef);
+    const saldoLama = snap.exists() ? Number(snap.data().points ?? 0) : 0;
+    
+    // 2. Hitung saldo baru (otomatis bertambah jika positif, berkurang jika negatif)
+    const saldoBaru = saldoLama + jumlah;
+
+    // 3. Simpan hasil penjumlahan ke Firestore
+    await setDoc(targetRef, {
+      email: email,
+      points: saldoBaru,
+      updatedAt: Date.now()
+    }, { merge: true });
+    // 4. Catat struk mutasi ke koleksi rans_point_logs
+    await addDoc(collection(db, "rans_point_logs"), {
+      email: email,
+      nominal: jumlah,
+      saldoAkhir: saldoBaru,
+      timestamp: Date.now(),
+      waktuString: new Date().toLocaleString('id-ID', {
+        day: '2-digit',
+        month: 'short',
+        year: 'numeric',
+        hour: '2-digit',
+        minute: '2-digit'
+      })
+    });
+    alert(`Berhasil memproses ${jumlah} Saldo X-nas Poin ke ${email}!\nTotal saldo sekarang: ${saldoBaru} Poin`);
+    emailInput.value = "";
+    jumlahInput.value = "";
+    tutupModalKirimPoin();
+  } catch (err) {
+    console.error("Gagal mengirim poin:", err);
+    alert("Gagal mengirim poin: " + err.message);
+  }
+};
+// Fungsi Admin Cek Jumlah Saldo X-Nas Berdasarkan Email
+window.cekXNasUser = async function() {
+  const emailInput = document.getElementById("inputEmailPoin");
+  const hasilEl = document.getElementById("hasilCekPoinText");
+  const email = emailInput.value.toLowerCase().trim();
+
+  if (!email || !email.includes("@")) {
+    alert("Masukkan email Google pembeli yang ingin dicek!");
+    return;
+  }
+
+  hasilEl.classList.remove("hidden");
+  hasilEl.textContent = "Mengecek Saldo X-Nas...";
+
+  try {
+    const targetRef = doc(db, "rans_user_points", email);
+    const snap = await getDoc(targetRef);
+    const poin = snap.exists() ? (snap.data().points ?? 0) : 0;
+    hasilEl.innerHTML = `Sisa Saldo X-Nas <b class="text-white">${email}</b>: <span class="text-amber-400 font-black">${poin} Poin</span>`;
+  } catch (err) {
+    console.error("Gagal cek X-Nas:", err);
+    hasilEl.textContent = "Gagal mengecek Saldo X-Nas.";
+  }
+};
+
+// DIRECT GLOBAL ROOT COLLECTIONS UNTUK SINKRONISASI REALTIME
+const accountsCol = collection(db, 'rans_accounts');
+const bannersCol = collection(db, 'rans_banners');
+const announcementsCol = collection(db, 'rans_announcements');
+const reviewsCol = collection(db, 'rans_reviews');
+
+const DEFAULT_BANNERS = [{
+id: 'b-default-1',
+title: '',
+subtitle: '',
+image: 'https://cdn.phototourl.com/member/2026-11-19-eb9cc42d-ca0a-455d-9fe7-fd5b7c6af5a7.jpg',
+createdAt: Date.now()
+},
+{
+id: 'b-default-2',
+title: '',
+subtitle: '',
+image: '',
+createdAt: Date.now() + 1000
+}];
+
+const DEFAULT_ACCOUNTS = [{
+id: 'acc-code-33',
+title: 'FF EVO 10 MAX 5 #33',
+category: 'FF 100-2JT',
+price: 800000,
+status: 'SOLD',
+images: [
+'https://cdn.phototourl.com/member/2026-10-05-03ac006d-1e22-4ea4-8944-4b4ebc55f553.jpg',
+],
+description: 'Detail Akun:Evo 10 max 5 gagah',
+createdAt: Date.now()
+},
+{
+id: 'acc-code-ff44',
+title: 'OPM RIPER GAGAH FF44',
+category: 'FF 100-2JT',
+price: 1000000,
+status: 'SOLD',
+images: [
+'https://cdn.phototourl.com/anon/2026-12-15-e52fe7b4-86eb-41c8-bcfb-a46c381ccfff.jpg'
+],
+description: 'OLD S7 S8 VAULT GAGAH + FJ',
+createdAt: Date.now() - 10000
+}];
+
+// GLOBAL APPLICATION STATE
+window.accounts = [];
+window.banners = [];
+window.announcements = [];
+window.reviews = [];
+window.currentCategory = 'Semua';
+window.searchQuery = '';
+window.onlyReadyFilter = false;
+window.isAdminLoggedIn = false;
+window.activeAccountDetail = null;
+window.currentCarouselIndex = 0;
+window.detailCarouselTimer = null;
+window.currentBannerIndex = 0;
+window.bannerTimer = null;
+async function initAuthAndFirestore() {
+  setupCategoryTabs();
+  try {
+    // Beri waktu Firebase memulihkan sesi Google dari local persistence.
+    const restoredUser = await initialAuthStateReady;
+    if (!restoredUser && !auth.currentUser) {
+      await signInAnonymously(auth);
+    }
+  } catch (err) {
+    console.error("Firebase Auth gagal:", err);
+    showToast("Auth Firebase gagal: " + (err.code || err.message), "error");
+  }
+
+  setupFirestoreListeners();
+}
+
+// Navigasi kategori dipasang terpisah dari sistem admin.
+function setupCategoryTabs() {
+  ["categoryTabs", "homeCategoryTabs"].forEach((id) => {
+    const tabs = document.getElementById(id);
+    if (!tabs || tabs.dataset.categoryReady === "1") return;
+    tabs.dataset.categoryReady = "1";
+    tabs.addEventListener("click", (event) => {
+      const button = event.target.closest("button[data-category]");
+      if (!button) return;
+      event.preventDefault();
+      window.setCategory(button.dataset.category);
+    });
+  });
+}
+
+function setupFirestoreListeners() {
+// 1. Listen for Realtime Accounts
+onSnapshot(accountsCol, (snapshot) => {
+if (snapshot.empty) {
+  // Koleksi baru memang kosong. Tampilkan data bawaan agar halaman tidak blank.
+  window.accounts = DEFAULT_ACCOUNTS.map(a => ({ ...a }));
+  renderAccounts();
+  const current = auth.currentUser;
+  if (current && !current.isAnonymous && ADMIN_EMAILS.includes((current.email || "").toLowerCase())) {
+    DEFAULT_ACCOUNTS.forEach(a => setDoc(doc(accountsCol, a.id), a).catch(err => console.error("Gagal membuat data awal akun:", err)));
+  }
+} else {
+window.accounts = snapshot.docs.map(d => ({
+id: d.id, ...d.data()
+}));
+window.accounts.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+
+renderAccounts();
+// If a product ID is present in the URL, open its detail after Firebase data loads.
+openProductFromUrl();
+if (window.isAdminLoggedIn) renderAdminAccountList();
+
+if (window.activeAccountDetail) {
+const updated = window.accounts.find(a => a.id === window.activeAccountDetail.id);
+if (updated) {
+window.activeAccountDetail = updated;
+updateCarouselImages();
+}
+}
+}
+}, (error) => {
+console.error("Error loading accounts:", error);
+});
+
+// 2. Listen for Realtime Banners
+onSnapshot(bannersCol, (snapshot) => {
+if (snapshot.empty) {
+  window.banners = DEFAULT_BANNERS.map(b => ({ ...b }));
+  renderBanners();
+  const current = auth.currentUser;
+  if (current && !current.isAnonymous && ADMIN_EMAILS.includes((current.email || "").toLowerCase())) {
+    DEFAULT_BANNERS.forEach(b => setDoc(doc(bannersCol, b.id), b).catch(err => console.error("Gagal membuat banner awal:", err)));
+  }
+} else {
+window.banners = snapshot.docs.map(d => ({
+id: d.id, ...d.data()
+}));
+window.banners.sort((a, b) => (a.createdAt || 0) - (b.createdAt || 0));
+renderBanners();
+if (window.isAdminLoggedIn) renderAdminBannerList();
+}
+}, (error) => {
+console.error("Error loading banners:", error);
+});
+
+
+// 4. Pengumuman realtime
+onSnapshot(announcementsCol, (snapshot) => {
+  window.announcements = snapshot.docs.map(d => ({id:d.id, ...d.data()})).sort((a,b)=>(b.createdAt||0)-(a.createdAt||0));
+  renderAnnouncements();
+  if (window.isAdminLoggedIn) renderAdminAnnouncementList();
+}, (error) => { console.error('Error loading announcements:', error); });
+
+// 5. Listen for Realtime Reviews
+onSnapshot(reviewsCol, (snapshot) => {
+window.reviews = snapshot.docs.map(d => ({
+id: d.id, ...d.data()
+}));
+window.reviews.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+if (window.activeAccountDetail) {
+renderReviews(window.activeAccountDetail.id);
+updateDetailRatingSummary(window.activeAccountDetail.id);
+}
+}, (error) => {
+console.error("Error loading reviews:", error);
+});
+
+}
+
+function safeText(value) {
+  return String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+}
+function linkifyAnnouncement(value) {
+  const escaped = safeText(value);
+  return escaped.replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1" target="_blank" rel="noopener noreferrer">$1</a>').replace(/\n/g, '<br>');
+}
+window.showPage = (page) => {
+  const map = {home:'pageHome',stock:'pageStock',announcements:'pageAnnouncements',profile:'pageProfile'};
+  Object.entries(map).forEach(([key,id]) => document.getElementById(id)?.classList.toggle('active', key===page));
+  document.querySelectorAll('.bottom-nav [data-page]').forEach(btn => btn.classList.toggle('active', btn.dataset.page===page));
+  document.body.classList.toggle('profile-open', page==='profile');
+  window.scrollTo({top:0,behavior:'smooth'});
+};
+function accountCardHTML(acc) {
+  const isSold = acc.status === 'SOLD';
+  const images = Array.isArray(acc.images) ? acc.images : [];
+  const mainImg = images[0] || 'https://placehold.co/400x300/0f172a/ffffff?text=Foto+Akun';
+  const formattedPrice = new Intl.NumberFormat('id-ID', {style:'currency',currency:'IDR',maximumFractionDigits:0}).format(acc.price || 0);
+  const cardBorder = isSold ? 'border-slate-700/80' : 'border-blue-500/70';
+  const readyGlow = isSold ? '' : 'shadow-[0_0_12px_rgba(37,99,235,.12)]';
+  const title = safeText(acc.title || 'Akun Game');
+  const category = safeText(acc.category || 'FREE FIRE');
+  const id = safeText(acc.id || '');
+  return `<div onclick="handleProductClick(event, '${id}')" class="glass-card ${cardBorder} ${readyGlow} rounded-2xl overflow-hidden flex flex-col justify-between group relative cursor-pointer select-none border">
+    <div>
+      <div class="relative aspect-[4/3] bg-black overflow-hidden">
+        <img src="${safeText(mainImg)}" alt="${title}" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/400x300/0f172a/ffffff?text=Foto+Akun'">
+        <span class="absolute top-2 left-2 bg-slate-950/90 text-slate-100 border border-white/15 text-[9px] font-extrabold px-2 py-1 rounded-md tracking-wide">${category}</span>
+      </div>
+      <div class="p-2.5 sm:p-3 space-y-1.5">
+        <h4 class="font-extrabold text-white text-xs sm:text-sm truncate font-rajdhani tracking-wide">${title}</h4>
+        <div class="pt-0.5"><span class="text-sm sm:text-base font-black text-[#10B981] font-rajdhani block">${formattedPrice}</span></div>
+<div class="flex items-center justify-between text-[9px] sm:text-[10px] text-slate-400 pt-2 border-t border-white/5 font-semibold"><span class="flex items-center gap-1.5 truncate"><img src="https://cdn.phototourl.com/anon/2026-12-17-57c2bf29-44d6-46fd-a91e-c076f40dfb20.jpg" alt="RANAS" class="w-3.5 h-3.5 rounded-full object-cover shrink-0"> RANAS</span><span class="text-[#F87171] font-bold flex items-center gap-0.5 shrink-0"><i class="fa-solid fa-fire"></i>Hot</span></div>
+      </div>
+    </div>
+    <div class="px-2.5 sm:px-3 pb-2.5 sm:pb-3"><div class="w-full ${isSold ? 'bg-slate-800/90 text-slate-400' : 'bg-blue-700 hover:bg-blue-600 text-white shadow-md shadow-blue-900/30'} text-[11px] sm:text-xs font-extrabold py-2.5 px-2 rounded-full flex items-center justify-center gap-1.5"><i class="fa-solid ${isSold ? 'fa-' : 'fa-cart-shopping'}"></i><span>${isSold ? 'Terjual' : 'Beli Sekarang'}</span></div></div>
+  </div>`;
+}
+
+function renderHomeStock() {
+  const el=document.getElementById('homeStockGrid'); if(!el) return;
+  const items=(window.accounts||[]).filter(a=>(window.currentCategory==='Semua'||a.category===window.currentCategory)&&(!window.searchQuery||String(a.title||'').toLowerCase().includes(window.searchQuery.toLowerCase())||String(a.description||'').toLowerCase().includes(window.searchQuery.toLowerCase()))).slice(0,4);
+  el.innerHTML=items.map(accountCardHTML).join('') || '<div class="col-span-full announcement-card text-center text-xs text-slate-400">Belum ada stok yang diposting.</div>';
+}
+window.renderAnnouncements = () => {
+  const el=document.getElementById('announcementList'); if(!el) return;
+  if(!window.announcements.length){el.innerHTML='<div class="announcement-card text-center text-xs text-slate-400">Belum ada pengumuman dari admin.</div>';return;}
+  el.innerHTML=window.announcements.map(a=>{
+    const photo=safeText(a.adminPhoto||'https://ui-avatars.com/api/?name=Reyzix+Store&background=1d4ed8&color=fff');
+    return `<article class="announcement-card"><div class="flex items-center gap-2 mb-2.5"><img src="${photo}" referrerpolicy="no-referrer" class="w-7 h-7 rounded-full object-cover border border-brand-400/40" alt="Admin"><div class="min-w-0"><p class="text-[11px] font-bold text-white">TIM REYZIX STORE</p></div></div><h3 class="text-sm font-extrabold text-white mb-2">${safeText(a.title)}</h3><div class="announcement-content">${linkifyAnnouncement(a.body||'')}</div></article>`;
+  }).join('');
+};
+window.saveAnnouncement=async(e)=>{e.preventDefault();if(!window.isAdminLoggedIn)return;const title=document.getElementById('announcementTitleInput').value.trim(),body=document.getElementById('announcementBodyInput').value.trim(),u=auth.currentUser;if(!title||!body||!u)return;try{const ref=doc(announcementsCol);await setDoc(ref,{title,body,adminUid:u.uid,adminEmail:u.email||'',adminName:u.displayName||'Admin',adminPhoto:u.photoURL||'',createdAt:Date.now()});document.getElementById('announcementTitleInput').value='';document.getElementById('announcementBodyInput').value='';showToast('Pengumuman berhasil diterbitkan.','success');}catch(err){console.error(err);showToast('Gagal menerbitkan pengumuman: '+err.message,'error');}};
+window.deleteAnnouncement=async(id)=>{if(!window.isAdminLoggedIn||!confirm('Hapus pengumuman ini?'))return;try{await deleteDoc(doc(announcementsCol,id));showToast('Pengumuman dihapus.','success');}catch(e){showToast('Gagal menghapus: '+e.message,'error');}};
+window.renderAdminAnnouncementList=()=>{const el=document.getElementById('adminAnnouncementList');if(!el)return;el.innerHTML=(window.announcements||[]).map(a=>`<div class="bg-slate-950 border border-white/10 rounded-xl p-3 flex items-start gap-2"><div class="flex-1 min-w-0"><p class="text-xs font-bold text-white">${safeText(a.title)}</p><p class="text-[10px] text-slate-400 mt-1 line-clamp-2">${safeText(a.body)}</p></div><button onclick="deleteAnnouncement('${safeText(a.id)}')" class="text-red-400 px-2"><i class="fa-solid fa-trash"></i></button></div>`).join('')||'<p class="text-xs text-slate-500">Belum ada pengumuman.</p>';};
+
+window.renderBanners = () => {
+const container = document.getElementById('bannerCarousel');
+const dotsContainer = document.getElementById('bannerDots');
+if (!container || window.banners.length === 0) return;
+
+if (window.currentBannerIndex >= window.banners.length) window.currentBannerIndex = 0;
+if (window.currentBannerIndex < 0) window.currentBannerIndex = window.banners.length - 1;
+
+const b = window.banners[window.currentBannerIndex];
+const hasTitle = b.title && b.title.trim().length > 0;
+
+if (!hasTitle && b.image) {
+container.innerHTML = `
+<div class="relative w-full h-full rounded-2xl overflow-hidden animate-modal-pop flex items-center justify-center bg-black">
+<img src="${b.image}" alt="Banner Image" class="w-full h-full object-cover rounded-2xl" onerror="this.src='https://placehold.co/1200x400/0f172a/ffffff?text=Reyzix.Str+Banner'">
+</div>
+`;
+} else {
+container.innerHTML = `
+<
+</div>
+</div>
+</div>
+`;
+}
+
+if (dotsContainer) {
+dotsContainer.innerHTML = window.banners.map((_, idx) => `
+<button onclick="setBannerIndex(${idx})" class="h-1.5 rounded-full transition-all ${idx === window.currentBannerIndex ? 'w-5 sm:w-6 bg-brand-500': 'w-1.5 bg-slate-700'}"></button>
+`).join('');
+}
+
+if (window.bannerTimer) clearInterval(window.bannerTimer);
+window.bannerTimer = setInterval(() => {
+nextBannerSlide();
+}, 6000);
+};
+
+window.nextBannerSlide = () => {
+if (window.banners.length === 0) return;
+window.currentBannerIndex = (window.currentBannerIndex + 1) % window.banners.length;
+renderBanners();
+};
+
+window.prevBannerSlide = () => {
+if (window.banners.length === 0) return;
+window.currentBannerIndex = (window.currentBannerIndex - 1 + window.banners.length) % window.banners.length;
+renderBanners();
+};
+
+window.setBannerIndex = (idx) => {
+window.currentBannerIndex = idx;
+renderBanners();
+};
+
+window.syncHomeSearch = (value) => {
+  window.searchQuery = value || '';
+  const stockInput=document.getElementById('searchInput');
+  if(stockInput) stockInput.value=window.searchQuery;
+  window.renderAccounts();
+  if(typeof renderHomeStock==='function') renderHomeStock();
+};
+
+window.renderAccounts = () => {
+  const grid = document.getElementById('accountsGrid');
+  const emptyState = document.getElementById('emptyState');
+  if (!grid) return;
+  const filtered = (window.accounts || []).filter(acc => {
+    const title = String(acc.title || '').toLowerCase();
+    const description = String(acc.description || '').toLowerCase();
+    const matchCat = (window.currentCategory === 'Semua') || (acc.category === window.currentCategory);
+    const matchSearch = title.includes(String(window.searchQuery || '').toLowerCase()) || description.includes(String(window.searchQuery || '').toLowerCase());
+    const matchReady = !window.onlyReadyFilter || acc.status === 'READY';
+    return matchCat && matchSearch && matchReady;
+  });
+  if (!filtered.length) {
+    grid.classList.add('hidden');
+    emptyState.classList.remove('hidden');
+  } else {
+    grid.classList.remove('hidden');
+    emptyState.classList.add('hidden');
+    grid.innerHTML = filtered.map(accountCardHTML).join('');
+  }
+  renderHomeStock();
+};
+
+window.renderAdminAccountList = () => {
+const listEl = document.getElementById('adminAccountList');
+if (!listEl) return;
+
+if (window.accounts.length === 0) {
+listEl.innerHTML = '<div class="text-center py-8 text-slate-500 text-xs italic">Belum ada akun yang diposting. Klik tombol "+ Tambah Akun" untuk menambah stok.</div>';
+return;
+}
+
+listEl.innerHTML = window.accounts.map(acc => {
+const isSold = acc.status === 'SOLD';
+const formattedPrice = new Intl.NumberFormat('id-ID', {
+style: 'currency', currency: 'IDR', maximumFractionDigits: 0
+}).format(acc.price || 0);
+
+return `
+<div class="bg-slate-950/80 border border-white/10 p-2.5 sm:p-3 rounded-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2.5 text-xs">
+<div class="space-y-1 max-w-sm">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="bg-brand-600/30 text-brand-300 border border-brand-500/40 text-[9px] font-bold px-2 py-0.5 rounded uppercase">${acc.category || 'Free Fire'}</span>
+<span class="text-[9px] font-bold px-2 py-0.5 rounded ${isSold ? 'bg-red-950 text-red-400 border border-red-800/60': 'bg-emerald-950 text-emerald-400 border border-emerald-800/60'}">${isSold ? 'SOLD': 'READY'}</span>
+</div>
+<h5 class="font-bold text-white font-rajdhani text-xs sm:text-sm truncate">${acc.title}</h5>
+<p class="text-amber-400 font-bold font-rajdhani">${formattedPrice}</p>
+</div>
+<div class="flex items-center gap-1.5 self-end sm:self-center">
+<button onclick="toggleAccountStatus('${acc.id}')" title="Ubah Status (Ready/Sold)" class="px-2 py-1.5 ${isSold ? 'bg-emerald-600 hover:bg-emerald-500': 'bg-amber-600 hover:bg-amber-500'} text-white rounded-lg font-bold text-[10px] flex items-center gap-1 transition">
+<i class="fa-solid fa-rotate"></i> ${isSold ? 'Ready': 'Sold'}
+</button>
+<button onclick="editAccount('${acc.id}')" title="Edit Akun" class="px-2 py-1.5 bg-blue-600 hover:bg-blue-500 text-white rounded-lg font-bold text-[10px] flex items-center gap-1 transition">
+<i class="fa-solid fa-pen"></i> Edit
+</button>
+<button onclick="deleteAccount('${acc.id}')" title="Hapus Akun" class="px-2 py-1.5 bg-red-600 hover:bg-red-500 text-white rounded-lg font-bold text-[10px] flex items-center gap-1 transition">
+<i class="fa-solid fa-trash"></i> Hapus
+</button>
+</div>
+</div>
+`;
+}).join('');
+};
+
+window.renderAdminBannerList = () => {
+const listEl = document.getElementById('adminBannerList');
+if (!listEl) return;
+
+if (window.banners.length === 0) {
+listEl.innerHTML = '<p class="text-xs text-slate-500 italic">Belum ada banner aktif.</p>';
+return;
+}
+
+listEl.innerHTML = window.banners.map(b => `
+<div class="bg-slate-950/80 border border-white/10 p-2.5 rounded-xl flex items-center justify-between gap-2">
+<div class="flex items-center gap-2.5 overflow-hidden">
+<img src="${b.image}" class="w-12 h-8 rounded object-cover shrink-0" onerror="this.src='https://placehold.co/100x60/0f172a/ffffff?text=Banner'">
+<div class="truncate">
+<p class="text-xs font-bold text-white truncate">${b.title || 'Banner Gambar'}</p>
+<p class="text-[10px] text-slate-400 truncate">${b.subtitle || '-'}</p>
+</div>
+</div>
+<button onclick="deleteBanner('${b.id}')" class="bg-red-600/80 hover:bg-red-600 text-white px-2 py-1 rounded text-[10px] font-bold shrink-0">
+<i class="fa-solid fa-trash"></i>
+</button>
+</div>
+`).join('');
+};
+
+window.editAccount = (id) => {
+const acc = window.accounts.find(a => a.id === id);
+if (!acc) return;
+document.getElementById('formAccountId').value = acc.id;
+document.getElementById('formTitle').value = acc.title || '';
+document.getElementById('formCategory').value = acc.category || 'FF 100-2JT';
+document.getElementById('formPrice').value = acc.price || '';
+document.getElementById('formStatus').value = acc.status || 'READY';
+document.getElementById('formImages').value = (acc.images || []).join(', ');
+document.getElementById('formDescription').value = acc.description || '';
+document.getElementById('formPostTitle').innerText = 'Edit Akun';
+switchAdminTab('posting');
+};
+
+window.deleteAccount = async (id) => {
+if (!window.isAdminLoggedIn) return;
+if (confirm("Yakin ingin menghapus akun ini dari stok?")) {
+try {
+await deleteDoc(doc(accountsCol, id));
+showToast('Akun berhasil dihapus!', 'info');
+} catch (err) {
+console.error("Error deleting account:", err);
+showToast('Gagal menghapus akun', 'error');
+}
+}
+};
+
+window.toggleAccountStatus = async (id) => {
+if (!window.isAdminLoggedIn) return;
+const acc = window.accounts.find(a => a.id === id);
+if (!acc) return;
+const newStatus = acc.status === 'READY' ? 'SOLD': 'READY';
+try {
+await updateDoc(doc(accountsCol, id), {
+status: newStatus
+});
+showToast(`Status akun diubah menjadi ${newStatus}`, 'success');
+} catch (err) {
+console.error("Error toggling status:", err);
+showToast('Gagal mengubah status', 'error');
+}
+};
+
+window.handleSaveBanner = async (e) => {
+e.preventDefault();
+const title = document.getElementById('bannerTitleInput').value.trim();
+const subtitle = document.getElementById('bannerSubtitleInput').value.trim();
+const image = document.getElementById('bannerImageInput').value.trim();
+
+if (!image) {
+showToast('URL Gambar Banner harus diisi!', 'error');
+return;
+}
+
+try {
+const newDocRef = doc(bannersCol);
+await setDoc(newDocRef, {
+id: newDocRef.id,
+title,
+subtitle,
+image,
+createdAt: Date.now()
+});
+document.getElementById('bannerTitleInput').value = '';
+document.getElementById('bannerSubtitleInput').value = '';
+document.getElementById('bannerImageInput').value = '';
+showToast('Banner baru berhasil ditambahkan!', 'success');
+} catch (err) {
+console.error("Error saving banner:", err);
+showToast('Gagal menambahkan banner', 'error');
+}
+};
+
+window.deleteBanner = async (id) => {
+if (!window.isAdminLoggedIn) return;
+if (confirm("Yakin ingin menghapus banner ini?")) {
+try {
+await deleteDoc(doc(bannersCol, id));
+showToast('Banner berhasil dihapus', 'info');
+} catch (err) {
+console.error("Error deleting banner:", err);
+showToast('Gagal menghapus banner', 'error');
+}
+}
+};
+
+window.handleProductClick = (e, accId) => {
+const card = e.currentTarget;
+const rect = card.getBoundingClientRect();
+
+const circle = document.createElement('span');
+const diameter = Math.max(rect.width, rect.height);
+circle.style.width = circle.style.height = `${diameter}px`;
+circle.style.left = `${e.clientX - rect.left - (diameter / 2)}px`;
+circle.style.top = `${e.clientY - rect.top - (diameter / 2)}px`;
+circle.classList.add('click-ripple');
+
+const existingRipple = card.querySelector('.click-ripple');
+if (existingRipple) existingRipple.remove();
+
+card.appendChild(circle);
+
+// Add the product ID to the address bar so this detail can be shared.
+const productUrl = new URL(window.location.href);
+productUrl.searchParams.set('produk', accId);
+history.pushState({
+productId: accId
+}, '', productUrl);
+
+setTimeout(() => {
+openAccountDetail(accId);
+}, 120);
+};
+
+// Resolve a shared product URL after the Firestore account list is available.
+window.openProductFromUrl = () => {
+const productId = new URLSearchParams(window.location.search).get('produk');
+if (!productId) return;
+
+const account = window.accounts.find(item => item.id === productId);
+if (account) {
+openAccountDetail(account.id);
+}
+};
+
+window.shareWebsite = async () => {
+  const shareUrl = new URL(window.location.href);
+  shareUrl.searchParams.delete('produk');
+  shareUrl.hash = '';
+  const url = shareUrl.toString();
+  const payload = {
+    title: 'Reyzix Store | Jual Beli Akun Game',
+    text: 'Cek stok akun game terbaru hanya di Reyzix Store!',
+    url
+  };
+  try {
+    if (navigator.share) {
+      await navigator.share(payload);
+      return;
+    }
+    if (navigator.clipboard && window.isSecureContext) {
+      await navigator.clipboard.writeText(url);
+      showToast('Link website berhasil disalin. Silakan bagikan ke WhatsApp.', 'success');
+      return;
+    }
+    const input=document.createElement('textarea');input.value=url;input.style.position='fixed';input.style.opacity='0';document.body.appendChild(input);input.select();
+    const copied=document.execCommand('copy');input.remove();
+    if(copied) showToast('Link website berhasil disalin.', 'success');
+    else window.prompt('Salin link website Reyzix Store:',url);
+  } catch(err) {
+    if(err && err.name!=='AbortError'){console.error('Gagal membagikan website:',err);showToast('Gagal membagikan website. Coba salin link secara manual.','error');}
+  }
+};
+
+window.shareProductLink = async () => {
+const acc = window.activeAccountDetail;
+if (!acc) {
+showToast('Pilih produk terlebih dahulu.', 'error');
+return;
+}
+
+const productUrl = new URL(window.location.href);
+productUrl.searchParams.set('produk', acc.id);
+productUrl.hash = '';
+
+try {
+if (navigator.share) {
+await navigator.share({
+title: acc.title || 'Produk Reyzix.Store',
+text: 'Lihat Akun game ini di Reyzix Store',
+url: productUrl.toString()
+});
+} else if (navigator.clipboard && window.isSecureContext) {
+await navigator.clipboard.writeText(productUrl.toString());
+('Disalin!', 'success');
+} else {
+const tempInput = document.createElement('textarea');
+tempInput.value = productUrl.toString();
+tempInput.style.position = 'fixed';
+tempInput.style.opacity = '0';
+document.body.appendChild(tempInput);
+tempInput.select();
+const copied = document.execCommand('copy');
+tempInput.remove();
+if (copied) {
+showToast('Disalin', 'success');
+} else {
+window.prompt('Salin link produk ini:', productUrl.toString());
+}
+}
+} catch (err) {
+if (err && err.name !== 'AbortError') {
+console.error('Gagal membagikan link produk:', err);
+showToast('Tidak dapat membagikan link. Coba lagi.', 'error');
+}
+}
+};
+
+window.openAccountDetail = (accId) => {
+const acc = window.accounts.find(a => a.id === accId);
+if (!acc) return;
+
+window.activeAccountDetail = acc;
+window.currentCarouselIndex = 0;
+
+const isSold = acc.status === 'SOLD';
+const formattedPrice = new Intl.NumberFormat('id-ID', {
+style: 'currency', currency: 'IDR', maximumFractionDigits: 0
+}).format(acc.price || 0);
+
+document.getElementById('detailTitleHeader').innerText = acc.title;
+document.getElementById('detailTitle').innerText = '\u00A0\u00A0' + acc.title;
+document.getElementById('detailPrice').innerText = formattedPrice + '\u00A0\u00A0';
+document.getElementById('detailDescription').innerText = acc.description || 'Tidak ada spesifikasi tambahan.';
+
+const statusBadge = document.getElementById('detailStatusBadge');
+if (isSold) {
+  statusBadge.style.display = 'none';
+} else {
+  statusBadge.style.display = 'flex';
+  statusBadge.innerHTML = '<i class="fa-solid "></i> ';
+}
+
+const buyBtn = document.getElementById('detailBuyBtn');
+if (isSold) {
+buyBtn.className = 'w-full bg-slate-800 text-slate-500 font-extrabold py-3 px-4 rounded-xl flex items-center justify-center gap-2 text-xs sm:text-sm cursor-not-allowed pointer-events-none';
+buyBtn.innerHTML = '<i class="fa-solid"></i> TERJUAL';
+buyBtn.onclick = null;
+} else {
+buyBtn.className = 'w-full bg-brand-600 hover:bg-brand-700 active:scale-[0.99] text-white font-extrabold py-3.5 px-4 rounded-xl shadow-lg glow-brand flex items-center justify-center gap-2 text-xs sm:text-sm transition-all';
+buyBtn.innerHTML = '<i class="fa-brands fa-whatsapp text-base sm:text-lg"></i> Beli Sekarang Via WhatsApp';
+
+const waMessage = encodeURIComponent(`Halo Admin Reyzix Store, saya berminat membeli akun berikut:\n\n*Judul Akun:* ${acc.title}\n*Kategori:* ${acc.category}\n*Harga:* ${formattedPrice}\n*Kode ID:* ${acc.id}\n\nAkun nya ready ngga king?`);
+buyBtn.href = "#";
+buyBtn.onclick = function(e) {
+  e.preventDefault();
+cekLoginSebelumBeli(`https://wa.me/6285355108535?text=${encodeURIComponent(decodeURIComponent(waMessage))}`);
+};
+}
+
+updateCarouselImages();
+renderReviews(acc.id);
+updateDetailRatingSummary(acc.id);
+
+showModal('detailModal');
+startDetailImageAutoSlide();
+};
+
+function startDetailImageAutoSlide() {
+if (window.detailCarouselTimer) clearInterval(window.detailCarouselTimer);
+window.detailCarouselTimer = setInterval(() => {
+if (window.activeAccountDetail && window.activeAccountDetail.images && window.activeAccountDetail.images.length > 1) {
+window.currentCarouselIndex = (window.currentCarouselIndex + 1) % window.activeAccountDetail.images.length;
+updateCarouselImages();
+}
+}, 3500);
+}
+
+window.updateCarouselImages = () => {
+if (!window.activeAccountDetail) return;
+const images = (window.activeAccountDetail.images && window.activeAccountDetail.images.length > 0)
+? window.activeAccountDetail.images: ['https://placehold.co/600x400/0f172a/ffffff?text=Reyzix.Str'];
+
+if (window.currentCarouselIndex >= images.length) window.currentCarouselIndex = 0;
+if (window.currentCarouselIndex < 0) window.currentCarouselIndex = images.length - 1;
+
+const carouselImg = document.getElementById('carouselImage');
+if (carouselImg) {
+carouselImg.style.opacity = '0.3';
+carouselImg.style.transform = 'scale(0.97)';
+
+setTimeout(() => {
+carouselImg.src = images[window.currentCarouselIndex];
+carouselImg.style.opacity = '1';
+carouselImg.style.transform = 'scale(1)';
+}, 150);
+}
+
+const counterEl = document.getElementById('imageCounter');
+if (counterEl) counterEl.innerText = `${window.currentCarouselIndex + 1} / ${images.length}`;
+
+const thumbContainer = document.getElementById('thumbnailsContainer');
+if (thumbContainer) {
+if (images.length <= 1) {
+thumbContainer.innerHTML = '';
+} else {
+thumbContainer.innerHTML = images.map((img, idx) => `
+<button onclick="setCarouselIndex(${idx})" class="w-10 h-10 sm:w-12 sm:h-12 rounded-lg overflow-hidden border-2 shrink-0 ${idx === window.currentCarouselIndex ? 'border-brand-500 scale-105 shadow-md': 'border-slate-800 opacity-60'} transition">
+<img src="${img}" class="w-full h-full object-cover">
+</button>
+`).join('');
+}
+}
+};
+
+window.prevImage = () => {
+window.currentCarouselIndex--;
+updateCarouselImages();
+startDetailImageAutoSlide();
+};
+
+window.nextImage = () => {
+window.currentCarouselIndex++;
+updateCarouselImages();
+startDetailImageAutoSlide();
+};
+
+window.setCarouselIndex = (idx) => {
+window.currentCarouselIndex = idx;
+updateCarouselImages();
+startDetailImageAutoSlide();
+};
+
+window.closeDetailModal = () => {
+closeModal('detailModal');
+if (window.detailCarouselTimer) clearInterval(window.detailCarouselTimer);
+window.activeAccountDetail = null;
+
+// Remove the product ID from the URL when returning to the catalog.
+const productUrl = new URL(window.location.href);
+if (productUrl.searchParams.has('produk')) {
+productUrl.searchParams.delete('produk');
+history.replaceState({}, '', productUrl);
+}
+};
+
+
+
+window.openAdminModal = () => {
+  const user = auth.currentUser;
+  const isAdmin = !!user && !user.isAnonymous &&
+    ADMIN_EMAILS.includes((user.email || "").trim().toLowerCase());
+  if (!isAdmin || !window.isAdminLoggedIn) {
+    showToast('Akses ditolak. Login menggunakan Gmail admin terlebih dahulu.', 'error');
+    return;
+  }
+  switchAdminTab('list');
+  showModal('adminPanelModal');
+};
+
+window.switchAdminTab = (tab) => {
+  const tabs = ['list', 'posting', 'banners', 'pointLogs', 'announcements'];
+  tabs.forEach(t => {
+    const tabEl = document.getElementById('adminTab' + t.charAt(0).toUpperCase() + t.slice(1));
+    const btnEl = document.getElementById('tab' + (
+      t === 'posting' ? 'Post' :
+      t === 'banners' ? 'Banner' :
+      t === 'pointLogs' ? 'PointLogs' : t === 'announcements' ? 'Announcements' :
+      'List'
+    ) + 'Btn');
+
+    if (tabEl) tabEl.classList.add('hidden');
+    if (btnEl) {
+      btnEl.classList.remove('border-brand-500', 'text-brand-400', 'active');
+      btnEl.classList.add('border-transparent', 'text-slate-400');
+    }
+  });
+
+  if (tab === 'list') {
+    document.getElementById('adminTabList')?.classList.remove('hidden');
+    const btn = document.getElementById('tabListBtn');
+    if (btn) {
+      btn.classList.add('border-brand-500', 'text-brand-400', 'active');
+      btn.classList.remove('border-transparent', 'text-slate-400');
+    }
+    renderAdminAccountList();
+  } else if (tab === 'posting') {
+    document.getElementById('adminTabPosting')?.classList.remove('hidden');
+    const btn = document.getElementById('tabPostBtn');
+    if (btn) {
+      btn.classList.add('border-brand-500', 'text-brand-400', 'active');
+      btn.classList.remove('border-transparent', 'text-slate-400');
+    }
+  } else if (tab === 'banners') {
+    document.getElementById('adminTabBanners')?.classList.remove('hidden');
+    const btn = document.getElementById('tabBannerBtn');
+    if (btn) {
+      btn.classList.add('border-brand-500', 'text-brand-400', 'active');
+      btn.classList.remove('border-transparent', 'text-slate-400');
+    }
+    renderAdminBannerList();
+  } else if (tab === 'pointLogs') {
+    document.getElementById('adminTabPointLogs')?.classList.remove('hidden');
+    const btn = document.getElementById('tabPointLogsBtn');
+    if (btn) {
+      btn.classList.add('border-brand-500', 'text-brand-400', 'active');
+      btn.classList.remove('border-transparent', 'text-slate-400');
+    }
+    window.loadPointLogs();
+  } else if (tab === 'announcements') {
+    document.getElementById('adminTabAnnouncements')?.classList.remove('hidden');
+    document.getElementById('tabAnnouncementsBtn')?.classList.add('border-brand-500','text-brand-400','active');
+    document.getElementById('tabAnnouncementsBtn')?.classList.remove('border-transparent','text-slate-400');
+    renderAdminAnnouncementList();
+  }
+};
+let allPointLogsCache = [];
+
+window.loadPointLogs = async () => {
+  const container = document.getElementById('pointLogsListContainer');
+  if (!container) return;
+  container.innerHTML = '<p class="text-center text-xs text-slate-500 py-6">Memuat mutasi poin...</p>';
+
+  try {
+    const q = query(collection(db, "rans_point_logs"), orderBy("timestamp", "desc"), limit(100));
+    const snap = await getDocs(q);
+
+    allPointLogsCache = [];
+    snap.forEach(docSnap => {
+      allPointLogsCache.push({ id: docSnap.id, ...docSnap.data() });
+    });
+
+    window.renderPointLogs(allPointLogsCache);
+  } catch (err) {
+    console.error("Gagal memuat mutasi poin:", err);
+    container.innerHTML = '<p class="text-center text-xs text-red-400 py-6">Gagal memuat data mutasi.</p>';
+  }
+};
+
+window.renderPointLogs = (logs) => {
+  const container = document.getElementById('pointLogsListContainer');
+  if (!container) return;
+
+  if (!logs.length) {
+    container.innerHTML = '<p class="text-center text-xs text-slate-500 py-6">Belum ada riwayat mutasi poin.</p>';
+    return;
+  }
+
+  container.innerHTML = logs.map((log, index) => {
+    const isPlus = Number(log.nominal) >= 0;
+    const formattedNominal = `${isPlus ? '+' : '-'}${Math.abs(Number(log.nominal)).toLocaleString('id-ID')}`;
+    const nominalColor = isPlus ? 'text-emerald-400' : 'text-rose-400';
+    const iconBg = isPlus ? 'bg-emerald-500/15 text-emerald-400' : 'bg-rose-500/15 text-rose-400';
+    const iconClass = isPlus ? 'fa-arrow-down-left' : 'fa-arrow-up-right';
+
+    return `
+      <div onclick="openPointLogDetail(${index})" class="cursor-pointer bg-slate-900/80 hover:bg-slate-800/90 border border-slate-800 rounded-xl p-3 flex items-center justify-between transition">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <div class="w-8 h-8 rounded-full ${iconBg} flex items-center justify-center shrink-0 text-xs">
+            <i class="fa-solid ${iconClass}"></i>
+          </div>
+          <div class="min-w-0">
+            <p class="text-xs font-semibold text-white truncate">${log.email}</p>
+            <p class="text-[10px] text-slate-400 mt-0.5">${log.waktuString || '-'}</p>
+          </div>
+        </div>
+        <div class="text-right shrink-0 ml-2">
+          <p class="text-xs font-bold ${nominalColor}">${formattedNominal}</p>
+          <p class="text-[10px] text-slate-500">Poin</p>
+        </div>
+      </div>
+    `;
+  }).join('');
+};
+
+window.filterPointLogs = () => {
+  const keyword = (document.getElementById('searchPointLogInput')?.value || '').toLowerCase().trim();
+  const filtered = allPointLogsCache.filter(item => (item.email || '').includes(keyword));
+  window.renderPointLogs(filtered);
+};
+
+window.openPointLogDetail = (index) => {
+  const keyword = (document.getElementById('searchPointLogInput')?.value || '').toLowerCase().trim();
+  const list = keyword ? allPointLogsCache.filter(item => (item.email || '').includes(keyword)) : allPointLogsCache;
+  const log = list[index];
+  if (!log) return;
+
+  const isPlus = Number(log.nominal) >= 0;
+  const formattedNominal = `${isPlus ? '+' : '-'}${Math.abs(Number(log.nominal)).toLocaleString('id-ID')} Poin`;
+
+  const iconEl = document.getElementById('detailLogIcon');
+  iconEl.className = `w-8 h-8 rounded-full flex items-center justify-center text-sm ${isPlus ? 'bg-emerald-500/20 text-emerald-400' : 'bg-rose-500/20 text-rose-400'}`;
+  iconEl.innerHTML = `<i class="fa-solid ${isPlus ? 'fa-plus' : 'fa-minus'}"></i>`;
+
+  document.getElementById('detailLogType').textContent = isPlus ? 'Penambahan Poin oleh Admin' : 'Pengurangan Poin oleh Admin';
+
+  const nomEl = document.getElementById('detailLogNominal');
+  nomEl.textContent = formattedNominal;
+  nomEl.className = `text-xl font-extrabold tracking-wide ${isPlus ? 'text-emerald-400' : 'text-rose-400'}`;
+
+  document.getElementById('detailLogEmail').textContent = log.email;
+  document.getElementById('detailLogDate').textContent = log.waktuString || '-';
+  document.getElementById('detailLogBalanceAfter').textContent = `${Number(log.saldoAkhir || 0).toLocaleString('id-ID')} Poin`;
+
+  document.getElementById('pointLogDetailModal')?.classList.remove('hidden');
+};
+
+window.closePointLogDetail = () => {
+  document.getElementById('pointLogDetailModal')?.classList.add('hidden');
+};
+window.resetAccountForm = () => {
+const formAccountId = document.getElementById('formAccountId');
+const formTitle = document.getElementById('formTitle');
+const formCategory = document.getElementById('formCategory');
+const formPrice = document.getElementById('formPrice');
+const formStatus = document.getElementById('formStatus');
+const formImages = document.getElementById('formImages');
+const formDescription = document.getElementById('formDescription');
+const formPostTitle = document.getElementById('formPostTitle');
+
+if (formAccountId) formAccountId.value = '';
+if (formTitle) formTitle.value = '';
+if (formCategory) formCategory.value = 'FF 100-2JT';
+if (formPrice) formPrice.value = '';
+if (formStatus) formStatus.value = 'READY';
+if (formImages) formImages.value = '';
+if (formDescription) formDescription.value = '';
+if (formPostTitle) formPostTitle.innerText = 'Tambah Akun Baru';
+};
+
+
+
+window.handleSaveAccount = async (e) => {
+e.preventDefault();
+const id = document.getElementById('formAccountId').value;
+const title = document.getElementById('formTitle').value.trim();
+const category = document.getElementById('formCategory').value;
+const price = parseFloat(document.getElementById('formPrice').value) || 0;
+const status = document.getElementById('formStatus').value;
+const imagesRaw = document.getElementById('formImages').value;
+const description = document.getElementById('formDescription').value.trim();
+
+const images = imagesRaw.split(',')
+.map(url => url.trim())
+.filter(url => url.length > 0);
+
+if (images.length === 0) {
+showToast('Harap masukkan minimal 1 URL foto akun', 'error');
+return;
+}
+
+try {
+if (id) {
+const targetDocRef = doc(accountsCol, id);
+await updateDoc(targetDocRef, {
+title, category, price, status, images, description, updatedAt: Date.now()
+});
+showToast('Postingan akun berhasil diperbarui!', 'success');
+} else {
+const newDocRef = doc(accountsCol);
+await setDoc(newDocRef, {
+id: newDocRef.id,
+title, category, price, status, images, description, createdAt: Date.now()
+});
+showToast('Akun baru berhasil diposting!', 'success');
+}
+
+resetAccountForm();
+switchAdminTab('list');
+} catch (err) {
+console.error("Error saving account:", err);
+showToast('Gagal menyimpan postingan akun!', 'error');
+}
+};
+
+window.toggleReadyFilter = () => {
+window.onlyReadyFilter = !window.onlyReadyFilter;
+const btn = document.getElementById('readyFilterBtn');
+const icon = document.getElementById('readyFilterIcon');
+
+if (window.onlyReadyFilter) {
+btn.className = 'bg-emerald-600/20 text-emerald-400 border border-emerald-500/50 text-xs font-bold px-3 py-2.5 rounded-xl transition-all flex items-center gap-1.5 shrink-0 shadow-md select-none active:scale-95';
+icon.className = 'fa-solid fa-circle-check text-emerald-400 text-xs';
+showToast('Filter Aktif: Menampilkan Akun READY Saja', 'success');
+} else {
+btn.className = 'bg-slate-900/80 hover:bg-slate-800 text-slate-300 border border-white/10 text-xs font-bold px-3 py-2.5 rounded-xl transition-all flex items-center gap-1.5 shrink-0 select-none shadow-inner active:scale-95';
+icon.className = 'fa-solid fa-circle-check text-slate-500 text-xs';
+showToast('Filter Off: Menampilkan Semua Akun', 'info');
+}
+renderAccounts();
+};
+
+window.toggleReviewForm = () => {
+const form = document.getElementById('reviewForm');
+if (form) form.classList.toggle('hidden');
+};
+
+window.submitReview = async () => {
+if (!window.activeAccountDetail) return;
+
+const name = document.getElementById('reviewName').value.trim() || 'Pembeli Reyzix.Str';
+const rating = parseInt(document.getElementById('reviewRating').value) || 5;
+const text = document.getElementById('reviewText').value.trim();
+
+if (!text) {
+showToast('Tuliskan ulasan Anda terlebih dahulu', 'error');
+return;
+}
+
+try {
+const newRevRef = doc(reviewsCol);
+await setDoc(newRevRef, {
+id: newRevRef.id,
+accountId: window.activeAccountDetail.id,
+name,
+rating,
+text,
+createdAt: Date.now()
+});
+
+document.getElementById('reviewText').value = '';
+document.getElementById('reviewForm').classList.add('hidden');
+showToast('Ulasan berhasil dikirim!', 'success');
+} catch (err) {
+console.error("Error submitting review:", err);
+showToast('Gagal mengirim ulasan', 'error');
+}
+};
+
+window.renderReviews = (accId) => {
+const container = document.getElementById('reviewsList');
+if (!container) return;
+
+const accReviews = window.reviews.filter(r => r.accountId === accId);
+
+if (accReviews.length === 0) {
+container.innerHTML = `<p class="text-xs text-slate-500 italic">Belum ada ulasan untuk akun ini.</p>`;
+return;
+}
+
+container.innerHTML = accReviews.map(r => {
+const starsHtml = `<i class="fa-solid fa-star text-amber-400"></i>`.repeat(r.rating || 5);
+const hasAdminReply = r.adminReply && r.adminReply.text;
+
+return `
+<div class="bg-slate-900/60 border border-white/10 p-2.5 sm:p-3 rounded-xl text-xs space-y-2">
+<div class="flex items-center justify-between">
+<span class="font-bold text-white flex items-center gap-1.5">
+<i class="fa-solid fa-circle-user text-slate-400"></i> ${r.name}
+</span>
+<div class="flex items-center gap-2">
+<span class="text-[10px] flex items-center gap-0.5">${starsHtml}</span>
+${window.isAdminLoggedIn ? `
+<button onclick="deleteReview('${r.id}')" title="Hapus Ulasan ini" class="text-red-400 hover:text-red-300 font-bold text-[10px] bg-red-500/10 hover:bg-red-500/20 px-2 py-0.5 rounded border border-red-500/30 transition">
+<i class="fa-solid fa-trash"></i> Hapus
+</button>
+`: ''}
+</div>
+</div>
+<p class="text-slate-300 leading-snug">${r.text}</p>
+
+<!-- TikTok Style Admin Reply Thread -->
+${hasAdminReply ? `
+<div class="mt-2 ml-2 sm:ml-4 pl-3 py-2 px-2.5 border-l-2 border-brand-500 bg-brand-950/40 rounded-r-xl border border-brand-500/20 space-y-1">
+<div class="flex items-center justify-between text-[10px] text-brand-400 font-bold">
+<span class="flex items-center gap-1">
+<i class="fa-solid fa-circle-check text-brand-400"></i> Dibalas oleh Reyzix.Str Official
+</span>
+${window.isAdminLoggedIn ? `
+<button onclick="deleteReply('${r.id}')" class="text-red-400 hover:text-red-300 font-semibold text-[9px] underline">
+Hapus Balasan
+</button>
+`: ''}
+</div>
+<p class="text-slate-200 text-xs leading-relaxed font-medium">${r.adminReply.text}</p>
+</div>
+`: ''}
+
+<!-- Admin Reply Action Box -->
+${window.isAdminLoggedIn && !hasAdminReply ? `
+<div class="pt-1">
+<button onclick="toggleReplyBox('${r.id}')" class="text-brand-400 hover:text-brand-300 font-bold text-[10px] flex items-center gap-1">
+<i class="fa-solid fa-reply"></i> Balas Ulasan
+</button>
+<div id="replyBox_${r.id}" class="hidden mt-2 pt-2 border-t border-white/10 space-y-2">
+<input type="text" id="replyInput_${r.id}" placeholder="Tulis balasan resmi toko..." class="w-full bg-slate-950 border border-white/10 text-xs rounded-lg px-2.5 py-1.5 text-white focus:outline-none focus:border-brand-500">
+<div class="flex justify-end gap-1.5">
+<button onclick="toggleReplyBox('${r.id}')" class="text-[10px] px-2.5 py-1 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-md font-bold">Batal</button>
+<button onclick="submitAdminReply('${r.id}')" class="text-[10px] px-2.5 py-1 bg-brand-600 hover:bg-brand-700 text-white rounded-md font-bold">Kirim Balasan</button>
+</div>
+</div>
+</div>
+`: ''}
+</div>
+`;
+}).join('');
+};
+
+window.deleteReview = async (reviewId) => {
+if (!window.isAdminLoggedIn) return;
+if (confirm("Apakah Anda yakin ingin menghapus ulasan pembeli ini?")) {
+try {
+await deleteDoc(doc(reviewsCol, reviewId));
+showToast('Ulasan berhasil dihapus', 'info');
+} catch (err) {
+console.error("Error deleting review:", err);
+showToast('Gagal menghapus ulasan', 'error');
+}
+}
+};
+
+window.toggleReplyBox = (reviewId) => {
+const box = document.getElementById(`replyBox_${reviewId}`);
+if (box) box.classList.toggle('hidden');
+};
+
+window.submitAdminReply = async (reviewId) => {
+if (!window.isAdminLoggedIn) return;
+const input = document.getElementById(`replyInput_${reviewId}`);
+if (!input) return;
+
+const replyText = input.value.trim();
+if (!replyText) {
+showToast('Tuliskan isi balasan terlebih dahulu', 'error');
+return;
+}
+
+try {
+await updateDoc(doc(reviewsCol, reviewId), {
+adminReply: {
+text: replyText,
+createdAt: Date.now()
+}
+});
+showToast('Balasan ulasan berhasil dikirim!', 'success');
+} catch (err) {
+console.error("Error submitting admin reply:", err);
+showToast('Gagal mengirim balasan ulasan', 'error');
+}
+};
+
+window.deleteReply = async (reviewId) => {
+if (!window.isAdminLoggedIn) return;
+if (confirm("Apakah Anda yakin ingin menghapus balasan admin pada ulasan ini?")) {
+try {
+await updateDoc(doc(reviewsCol, reviewId), {
+adminReply: deleteField()
+});
+showToast('Balasan ulasan berhasil dihapus', 'info');
+} catch (err) {
+console.error("Error deleting reply:", err);
+showToast('Gagal menghapus balasan', 'error');
+}
+}
+};
+
+window.updateDetailRatingSummary = (accId) => {
+const accReviews = window.reviews.filter(r => r.accountId === accId);
+const scoreEl = document.getElementById('detailRatingScore');
+const countEl = document.getElementById('detailRatingCount');
+const starsContainer = document.getElementById('detailStarsContainer');
+
+if (!scoreEl || !countEl || !starsContainer) return;
+
+if (accReviews.length === 0) {
+scoreEl.innerText = '5.0';
+countEl.innerText = '(0 Ulasan)';
+starsContainer.innerHTML = '<i class="fa-solid fa-star"></i>'.repeat(5);
+} else {
+const totalRating = accReviews.reduce((sum, r) => sum + (r.rating || 5), 0);
+const avg = (totalRating / accReviews.length).toFixed(1);
+scoreEl.innerText = avg;
+countEl.innerText = `(${accReviews.length} Ulasan)`;
+
+const roundedAvg = Math.round(avg);
+starsContainer.innerHTML = '<i class="fa-solid fa-star"></i>'.repeat(roundedAvg);
+}
+};
+
+window.setCategory = (cat) => {
+  window.currentCategory = cat;
+  document.querySelectorAll('#categoryTabs .cat-btn, #homeCategoryTabs .cat-btn').forEach(btn => {
+    const active=btn.dataset.category===cat;
+    btn.classList.toggle('active',active);
+    btn.classList.toggle('bg-brand-600',active);
+    btn.classList.toggle('text-white',active);
+    btn.classList.toggle('border-brand-500/50',active);
+    btn.classList.toggle('shadow-md',active);
+    btn.classList.toggle('bg-slate-900/80',!active);
+    btn.classList.toggle('text-slate-300',!active);
+    btn.classList.toggle('border-white/10',!active);
+  });
+  renderAccounts();
+  renderHomeStock();
+};
+
+window.filterProducts = () => {
+window.searchQuery = document.getElementById('searchInput').value;
+if(document.getElementById('homeSearchInput')) document.getElementById('homeSearchInput').value = window.searchQuery;
+renderAccounts();
+};
+
+window.scrollToGrid = () => {
+const grid = document.getElementById('accountsGrid');
+if (grid) grid.scrollIntoView({
+behavior: 'smooth'
+});
+};
+
+window.showModal = (id) => {
+const modal = document.getElementById(id);
+if (modal) modal.classList.remove('hidden');
+};
+
+window.closeModal = (id) => {
+const modal = document.getElementById(id);
+if (modal) modal.classList.add('hidden');
+};
+
+window.showToast = (msg, type = 'info') => {
+const toast = document.getElementById('toast');
+const icon = document.getElementById('toastIcon');
+const message = document.getElementById('toastMessage');
+
+if (!toast || !icon || !message) return;
+
+message.innerText = msg;
+
+if (type === 'success') {
+icon.className = 'fa-solid fa-circle-check text-emerald-400 text-lg';
+} else if (type === 'error') {
+icon.className = 'fa-solid fa-circle-exclamation text-red-400 text-lg';
+} else {
+icon.className = 'fa-solid fa-circle-info text-brand-400 text-lg';
+}
+
+toast.classList.remove('translate-y-20', 'opacity-0');
+toast.classList.add('translate-y-0', 'opacity-100');
+
+setTimeout(() => {
+toast.classList.remove('translate-y-0', 'opacity-100');
+toast.classList.add('translate-y-20', 'opacity-0');
+}, 3000);
+};
+
+// Keep the detail popup in sync with browser back/forward navigation.
+window.addEventListener('popstate', () => {
+const productId = new URLSearchParams(window.location.search).get('produk');
+if (productId) {
+if (window.accounts.length) openAccountDetail(productId);
+} else if (window.activeAccountDetail) {
+closeModal('detailModal');
+if (window.detailCarouselTimer) clearInterval(window.detailCarouselTimer);
+window.activeAccountDetail = null;
+}
+});
+
+// START INITIALIZATION ON LOAD
+window.addEventListener('DOMContentLoaded', () => {
+  initAuthAndFirestore();
+  showPage('home');
+});
+
+// Fungsi Modal Gambar Penuh
+window.openFullImage = function() {
+  const currentImgSrc = document.getElementById('carouselImage').src;
+  const fullModal = document.getElementById('fullImageModal');
+  const fullImg = document.getElementById('fullImageView');
+  
+  if (currentImgSrc) {
+    fullImg.src = currentImgSrc;
+    fullModal.classList.remove('hidden');
+  }
+};
+
+window.closeFullImage = function() {
+  document.getElementById('fullImageModal').classList.add('hidden');
+};
+</script>
+<!-- Modal Gambar Penuh -->
+<div id="fullImageModal" onclick="closeFullImage()" class="fixed inset-0 z-[999] hidden bg-black/95 flex items-center justify-center p-4 backdrop-blur-sm">
+
+  <!-- Tombol Tutup -->
+  <button onclick="closeFullImage()" class="absolute top-4 right-4 bg-white/10 hover:bg-white/20 text-white w-10 h-10 rounded-full flex items-center justify-center border border-white/20 transition">
+    <i class="fa-solid fa-xmark text-lg"></i>
+  </button>
+  
+  <!-- Gambar Utuh -->
+  <img id="fullImageView" src="" alt="Gambar Penuh" onclick="event.stopPropagation()" class="max-w-full max-h-[90vh] object-contain rounded-lg shadow-2xl">
+</div>
+
+<script>
+  window.openUserProfileModal = function() {
+    const modal = document.getElementById("userProfileModal");
+    if (modal) {
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+  };
+
+  window.tutupUserProfileModal = function() {
+    const modal = document.getElementById("userProfileModal");
+    if (modal) {
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+  };
+
+  window.tukarReyPoin = function() {
+    const email = document.getElementById("profilModalEmail").textContent;
+    const poin = document.getElementById("profilModalPoin").textContent;
+    const pesan = encodeURIComponent(`Halo Admin Reyzix, saya ingin menukarkan Saldo X-nas Poin saya dengan akun gratis.\n\n*Email:* ${email}\n*Total Saldo X-nas Poin:* ${poin} Poin`);
+    window.open(`https://wa.me{pesan}`, "_blank");
+  };
+</script>
+<!-- MODAL ADMIN: KIRIM Saldo X-nas Poin -->
+<div id="modalKirimPoin" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+    <div class="bg-slate-900 border border-white/10 w-full max-w-sm rounded-2xl shadow-2xl overflow-hidden">
+        <div class="flex items-center justify-between px-5 py-4 border-b border-white/10 bg-slate-950/50">
+            <h3 class="text-sm font-extrabold text-white flex items-center gap-2">
+                <i class="fa-solid fa-coins text-amber-400"></i> Kirim Saldo X-nas Poin
+            </h3>
+            <button onclick="tutupModalKirimPoin()" class="w-8 h-8 rounded-xl bg-white/5 hover:bg-white/10 text-slate-400 hover:text-white flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <form onsubmit="kirimReyPoinKeUser(event)" class="p-5 space-y-4">
+            <div>
+                <label class="block text-xs font-bold text-slate-300 mb-1.5">Email Google Pembeli</label>
+                <div class="flex gap-2">
+                    <input type="email" id="inputEmailPoin" required placeholder="contoh: pembeli@gmail.com"
+                        class="flex-1 min-w-0 bg-slate-950 border border-white/10 rounded-xl px-3.5 py-2.5 text-xs text-white focus:border-amber-500 focus:outline-none">
+                    <button type="button" onclick="cekXNasUser()"
+                        class="bg-white/10 hover:bg-white/20 border border-white/15 text-amber-400 text-xs font-extrabold px-3.5 py-2.5 rounded-xl transition-all shrink-0 active:scale-95">
+                        <i class="fa-solid fa-magnifying-glass mr-1"></i> Cek
+                    </button>
+                </div>
+                <p id="hasilCekPoinText" class="hidden mt-2 text-[11px] text-slate-300 bg-white/5 border border-white/10 px-3 py-2 rounded-xl"></p>
+            </div>
+            <div>
+                <label class="block text-xs font-bold text-slate-300 mb-1.5">Jumlah Poin yang Dikirim</label>
+                <input type="text" id="inputJumlahPoin" required placeholder="Contoh: 50 (atau -50 untuk kurangi)"
+                    class="w-full bg-slate-950 border border-white/10 rounded-xl px-3.5 py-2.5 text-xs text-white focus:border-amber-500 focus:outline-none">
+            </div>
+            <button type="submit"
+                class="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-xs py-3 rounded-xl transition-all flex items-center justify-center gap-2 shadow-lg active:scale-95">
+                <i class="fa-solid fa-paper-plane"></i> Kirim Poin Sekarang
+            </button>
+        </form>
+    </div>
+</div>
+
+<script>
+  window.bukaModalKirimPoin = function() {
+    const m = document.getElementById("modalKirimPoin");
+    if (m) {
+      m.classList.remove("hidden");
+      m.classList.add("flex");
+    }
+  };
+  window.tutupModalKirimPoin = function() {
+    const m = document.getElementById("modalKirimPoin");
+    if (m) {
+      m.classList.add("hidden");
+      m.classList.remove("flex");
+    }
+  };
+</script>
+<script>
+(() => {
+  'use strict';
+
+  const CLOUDINARY_CLOUD_NAME = 'h4wxtwez';
+  const CLOUDINARY_UPLOAD_PRESET = 'ml_default';
+
+  const SELECTOR = [
+    'textarea[placeholder*="example.com" i]',
+    'input[placeholder*="example.com" i]',
+    'input[placeholder*="URL" i]',
+    'textarea[placeholder*="URL" i]'
+  ].join(',');
+
+  const API_URL =
+    `https://api.cloudinary.com/v1_1/${CLOUDINARY_CLOUD_NAME}/image/upload`;
+
+  function pasangUpload(kotak) {
+    // Hindari pemasangan tombol berkali-kali.
+    if (kotak.dataset.cloudinaryUploadReady === 'true') return;
+    kotak.dataset.cloudinaryUploadReady = 'true';
+
+    const tombol = document.createElement('button');
+    tombol.type = 'button';
+    tombol.textContent = 'Pilih Gambar dari Galeri / File';
+
+    tombol.style.cssText = [
+      'display:block',
+      'width:100%',
+      'margin:8px 0',
+      'padding:10px 14px',
+      'background:#38bdf8',
+      'color:white',
+      'border:0',
+      'border-radius:6px',
+      'font-size:13px',
+      'font-weight:bold',
+      'cursor:pointer'
+    ].join(';');
+
+    const inputFile = document.createElement('input');
+    inputFile.type = 'file';
+    inputFile.accept = 'image/*';
+    inputFile.multiple = true;
+    inputFile.hidden = true;
+
+    tombol.addEventListener('click', () => {
+      if (!tombol.disabled) inputFile.click();
+    });
+
+    inputFile.addEventListener('change', async () => {
+      const files = Array.from(inputFile.files || []);
+      if (!files.length) return;
+
+      const gambar = files.filter(file =>
+        file.type.startsWith('image/')
+      );
+
+      if (!gambar.length) {
+        alert('Silakan pilih file gambar yang valid.');
+        inputFile.value = '';
+        return;
+      }
+
+      tombol.disabled = true;
+      tombol.textContent = `Mengupload 0/${gambar.length}...`;
+
+      const linksBerhasil = [];
+      const errors = [];
+
+      try {
+        for (let i = 0; i < gambar.length; i++) {
+          const file = gambar[i];
+
+          tombol.textContent =
+            `Mengupload ${i + 1}/${gambar.length}...`;
+
+          const formData = new FormData();
+          formData.append('file', file);
+          formData.append('upload_preset', CLOUDINARY_UPLOAD_PRESET);
+
+          try {
+            const response = await fetch(API_URL, {
+              method: 'POST',
+              body: formData
+            });
+
+            const result = await response.json();
+
+            if (!response.ok || !result.secure_url) {
+              throw new Error(
+                result.error?.message || `HTTP ${response.status}`
+              );
+            }
+
+            linksBerhasil.push(result.secure_url);
+          } catch (error) {
+            console.error('Upload gagal:', file.name, error);
+            errors.push(`${file.name}: ${error.message}`);
+          }
+        }
+
+        if (linksBerhasil.length) {
+          const nilaiLama = kotak.value.trim();
+
+          // Tambahkan URL baru tanpa menghapus URL sebelumnya.
+          kotak.value = [
+            nilaiLama,
+            ...linksBerhasil
+          ].filter(Boolean).join(', ');
+
+          kotak.dispatchEvent(new Event('input', {
+            bubbles: true
+          }));
+
+          kotak.dispatchEvent(new Event('change', {
+            bubbles: true
+          }));
+        }
+
+        if (errors.length) {
+          alert(
+            `${linksBerhasil.length} gambar berhasil diupload.\n` +
+            `${errors.length} gambar gagal.\n\n` +
+            errors.join('\n')
+          );
+        } else {
+          alert(`${linksBerhasil.length} gambar berhasil diupload!`);
+        }
+      } finally {
+        tombol.disabled = false;
+        tombol.textContent = '📁 Pilih Gambar dari Galeri / File';
+        inputFile.value = '';
+      }
+    });
+
+    kotak.insertAdjacentElement('afterend', tombol);
+    tombol.insertAdjacentElement('afterend', inputFile);
+  }
+
+  function mulai() {
+    document.querySelectorAll(SELECTOR).forEach(pasangUpload);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', mulai);
+  } else {
+    mulai();
+  }
+
+  // Menangani kolom URL yang muncul belakangan pada halaman dinamis.
+  const observer = new MutationObserver(() => mulai());
+
+  observer.observe(document.documentElement, {
+    childList: true,
+    subtree: true
+  });
+})();
+</script>
+</body>
+</html>
